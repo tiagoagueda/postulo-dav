@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-dav\n"
-"PO-Revision-Date: 2026-10-22 21:54+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-26 04:49+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Akan <https://translate.tiagoagueda.com/projects/postulo/plugin-dav/ak/>\n"
 "Language: ak\n"
 "MIME-Version: 1.0\n"
@@ -18,751 +18,782 @@ msgstr ""
 #, python-format
 msgid "%(count)d collection chosen"
 msgid_plural "%(count)d collections chosen"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Wɔapaw collection %(count)d"
+msgstr[1] "Wɔapaw collection %(count)d"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d events on the calendar are not from Postulo and were left alone."
-msgstr ""
+msgstr "Dwumadie %(count)d a ɛwɔ kalenda no so mfiri Postulo, na wɔamfa wɔn nsa anka."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d records are paired with something outside the chosen collection and were left alone."
-msgstr ""
+msgstr "Wɔde twerɛtohɔ %(count)d ne biribi a ɛnni collection a wɔpaweɛ no mu ayɛ pair, na wɔamfa wɔn nsa anka."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d records were not sent, because sending that kind is switched off."
-msgstr ""
+msgstr "Wɔammane twerɛtohɔ %(count)d, ɛfiri sɛ wɔadum saa su no mane."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d task in the task list is not from Postulo and was left alone."
 msgid_plural "%(count)d tasks in the task list are not from Postulo and were left alone."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Adwuma ketewa %(count)d a ɛwɔ nnwuma nketewa list no mu mfiri Postulo, na wɔamfa wɔn nsa anka."
+msgstr[1] "Nnwuma nketewa %(count)d a ɛwɔ nnwuma nketewa list no mu mfiri Postulo, na wɔamfa wɔn nsa anka."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(kind)s removed from the calendar on another device; kept here."
-msgstr ""
+msgstr "Wɔayi %(kind)s afiri kalenda no so wɔ afidie foforɔ so; wɔakora wɔ ha."
 
 #: src/postulo_dav/backup.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(name)s is not one of the backups this destination keeps, so it was not deleted."
-msgstr ""
+msgstr "%(name)s nyɛ backup a baabi a backup no kɔ yi kora no mu baako, enti wɔampopa."
 
 #: src/postulo_dav/sync.py
 msgid "(no company)"
-msgstr ""
+msgstr "(adwumakuo biara nni hɔ)"
 
 #: src/postulo_dav/sync.py
 msgid "(no title)"
-msgstr ""
+msgstr "(asɛmti biara nni hɔ)"
 
 #: src/postulo_dav/sync.py
 msgid "A card cannot be made into that."
-msgstr ""
+msgstr "Wɔntumi mfa card nyɛ saa."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "A contact deleted here had been changed on the phone since the last sync. The card was left in the address book, and comes back as a contact on the next run."
-msgstr ""
+msgstr "Wɔsesaa nkitahodini bi a wɔpopaa no wɔ ha wɔ fon no so firi berɛ a wɔyɛɛ sync a ɛtwa toɔ no. Wɔgyaa card no wɔ address book no mu, na ɛbɛsan aba sɛ nkitahodini wɔ sync a ɛdi hɔ no mu."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "A different file is already called %(name)s in the folder, and it was not overwritten."
-msgstr ""
+msgstr "Fael foforɔ wɔ folder no mu dada a ne din de %(name)s, na wɔantwerɛ no so."
 
 #: src/postulo_dav/sync.py
 msgid "A reminder changed on both sides at once; next run decides."
-msgstr ""
+msgstr "Nkaebɔ bi asesa wɔ afa mmienu no nyinaa prɛko pɛ; sync a ɛdi hɔ no bɛsi gyinaeɛ."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "A reminder deleted here had been changed on the phone since the last sync. The task was left in the task list."
-msgstr ""
+msgstr "Wɔsesaa nkaebɔ bi a wɔpopaa no wɔ ha wɔ fon no so firi berɛ a wɔyɛɛ sync a ɛtwa toɔ no. Wɔgyaa adwuma ketewa no wɔ nnwuma nketewa list no mu."
 
 #: src/postulo_dav/dav.py src/postulo_dav/files.py
 msgid "A request outside the chosen collections was not sent."
-msgstr ""
+msgstr "Wɔammane server abisadeɛ bi a ɛnni collection a wɔpaweɛ no mu."
 
 #: src/postulo_dav/sync.py
 msgid "A task changed on both sides at once; next run decides."
-msgstr ""
+msgstr "Adwuma ketewa bi asesa wɔ afa mmienu no nyinaa prɛko pɛ; sync a ɛdi hɔ no bɛsi gyinaeɛ."
 
 #: src/postulo_dav/sync.py
 msgid "A task moved to another address; still paired."
-msgstr ""
+msgstr "Adwuma ketewa bi kɔɔ address foforɔ so; wɔda so ayɛ pair."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "address book"
-msgstr ""
+msgstr "address nwoma"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Address book"
-msgstr ""
+msgstr "Address nwoma"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Address books"
-msgstr ""
+msgstr "Address nwoma ahodoɔ"
 
 #: src/postulo_dav/sync.py
 msgid "addresses"
-msgstr ""
+msgstr "address ahodoɔ"
 
 #: src/postulo_dav/store.py
 msgid "All in the folder, with descriptive names"
-msgstr ""
+msgstr "Ne nyinaa wɔ folder no mu, a din no kyerɛkyerɛ mu"
 
 #: src/postulo_dav/sync.py
 msgid "All of them"
-msgstr ""
+msgstr "Ne nyinaa"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Also keep two tasks for each application in the task list: one to apply, which ticking sends to you as a suggestion, and one to hear back, which closes when the application ends. Reminders about an application sit under its open task."
-msgstr ""
+msgstr "San kora nnwuma nketewa mmienu ma adwumabisa biara wɔ nnwuma nketewa list no mu: baako a ɛyɛ sɛ wobɛbisa adwuma no, a sɛ wohyɛ no nsodeɛ a ɛba wo nkyɛn sɛ nyansahyɛ, ne baako a ɛyɛ sɛ wobɛnya mmuaeɛ, a wɔto mu berɛ a adwumabisa no aba awieeɛ. Nkaebɔ a ɛfa adwumabisa bi ho hyɛ n'adwuma ketewa a abue no aseɛ."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Also write the whole days of the Calendar page (application deadlines, closing dates of listings and dates an offer must be answered by) to the calendar as all-day events, one way: a change made on the phone is written over. Needs the instance to know its own address."
-msgstr ""
+msgstr "San twerɛ Kalenda krataafa no so nna a ɛyɛ da mu nyinaa (adwumabisa nna a ɛtwa toɔ, adwuma nhokwan nna a wɔto mu ne nna a ɛsɛ sɛ wobua adwuma offer) kɔ kalenda no so sɛ dwumadie a ɛdi da mu nyinaa, ɔfa baako: wɔtwerɛ nsesaeɛ a wɔyɛ wɔ fon no so no so. Ɛhia sɛ Postulo server no nim ne ara ne address."
 
 #: src/postulo_dav/sync.py
 msgid "An app password where the server offers one. Stored encrypted."
-msgstr ""
+msgstr "App password, wɔ baabi a server no ma bi. Wɔde encryption bɔ ho ban kora."
 
 #: src/postulo_dav/sync.py
 msgid "An interview changed on both sides at once; next run decides."
-msgstr ""
+msgstr "Interview bi asesa wɔ afa mmienu no nyinaa prɛko pɛ; sync a ɛdi hɔ no bɛsi gyinaeɛ."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "An interview deleted here had been changed on the phone since the last sync. The event was left on the calendar."
-msgstr ""
+msgstr "Wɔsesaa interview bi a wɔpopaa no wɔ ha wɔ fon no so firi berɛ a wɔyɛɛ sync a ɛtwa toɔ no. Wɔgyaa dwumadie no wɔ kalenda no so."
 
 #: src/postulo_dav/sync.py
 msgid "An interview moved to another address on the calendar; still paired."
-msgstr ""
+msgstr "Interview bi kɔɔ address foforɔ so wɔ kalenda no so; wɔda so ayɛ pair."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Apply to %(role)s at %(company)s"
-msgstr ""
+msgstr "Bisa adwuma sɛ %(role)s wɔ %(company)s"
 
 #: src/postulo_dav/store.py
 msgid "By company and role, each in its own folder"
-msgstr ""
+msgstr "Adwumakuo ne dibea so, emu biara wɔ ne ara ne folder mu"
 
 #: src/postulo_dav/sync.py
 msgid "calendar"
-msgstr ""
+msgstr "kalenda"
 
 #: src/postulo_dav/sync.py
 msgid "Calendar"
-msgstr ""
+msgstr "Kalenda"
 
 #: src/postulo_dav/sync.py
 msgid "Calendars"
-msgstr ""
+msgstr "Kalenda ahodoɔ"
 
 #: src/postulo_dav/sync.py
 msgid "Cancelled on the calendar."
-msgstr ""
+msgstr "Wɔatwa mu wɔ kalenda no so."
 
 #: src/postulo_dav/sync.py
 msgid "CardDAV and CalDAV"
-msgstr ""
+msgstr "CardDAV ne CalDAV"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Changed here on %(when)s: %(text)s"
-msgstr ""
+msgstr "Wɔsesaeɛ wɔ ha wɔ %(when)s: %(text)s"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Changed here, but changed on the phone later; took theirs."
-msgstr ""
+msgstr "Wɔsesaeɛ wɔ ha, nanso akyire yi wɔsesaeɛ wɔ fon no so; wɔafa fon no dea."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Changed on the phone on %(when)s: %(text)s"
-msgstr ""
+msgstr "Wɔsesaeɛ wɔ fon no so wɔ %(when)s: %(text)s"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Changed on the phone, but changed here later; kept ours."
-msgstr ""
+msgstr "Wɔsesaeɛ wɔ fon no so, nanso akyire yi wɔsesaeɛ wɔ ha; wɔakora ha dea."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Collections"
-msgstr ""
+msgstr "Collection ahodoɔ"
 
 #: src/postulo_dav/sync.py
 msgid "Deadlines and dates"
-msgstr ""
+msgstr "Nna a ɛtwa toɔ ne nna ahodoɔ"
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py
 msgid "Folder address"
-msgstr ""
+msgstr "Folder address"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Found the %(what)s “%(name)s” (%(how)s)."
-msgstr ""
+msgstr "Wɔahunu %(what)s “%(name)s” (%(how)s)."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Found the address book “%(book)s” (%(book_href)s) and the calendar “%(calendar)s” (%(calendar_href)s)."
-msgstr ""
+msgstr "Wɔahunu address book “%(book)s” (%(book_href)s) ne kalenda “%(calendar)s” (%(calendar_href)s)."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Found the task list “%(name)s” (%(href)s)."
-msgstr ""
+msgstr "Wɔahunu nnwuma nketewa list “%(name)s” (%(href)s)."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "From the card “%(name)s”: %(details)s"
-msgstr ""
+msgstr "Ɛfiri card “%(name)s” so: %(details)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Hear back from %(company)s about %(role)s"
-msgstr ""
+msgstr "Nya mmuaeɛ firi %(company)s hɔ fa %(role)s ho"
 
 #: src/postulo_dav/store.py
 msgid "How files are arranged"
-msgstr ""
+msgstr "Sɛdeɛ wɔhyehyɛ fael ahodoɔ"
 
 #: src/postulo_dav/sync.py
 msgid "it could not be saved here"
-msgstr ""
+msgstr "wɔantumi ankora wɔ ha"
 
 #: src/postulo_dav/sync.py
 msgid "it has no time zone"
-msgstr ""
+msgstr "ɛnni time zone"
 
 #: src/postulo_dav/sync.py
 msgid "it is an all-day event"
-msgstr ""
+msgstr "ɛyɛ dwumadie a ɛdi da mu nyinaa"
 
 #: src/postulo_dav/sync.py
 msgid "its address or identifier is too long"
-msgstr ""
+msgstr "ne address anaa ne ID ware dodo"
 
 #: src/postulo_dav/sync.py
 msgid "its time cannot be read"
-msgstr ""
+msgstr "wɔntumi nkenkan ne berɛ"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "its time zone “%(zone)s” is not known here"
-msgstr ""
+msgstr "wɔnnim ne time zone “%(zone)s” wɔ ha"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Marked as applied in the task list"
-msgstr ""
+msgstr "Wɔahyɛ no nsodeɛ sɛ Woabisa adwuma wɔ nnwuma nketewa list no mu"
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "More than one %(what)s is chosen, and a connection syncs one: none was used. Add a connection for each, or let the others go."
-msgstr ""
+msgstr "Wɔapaw %(what)s a ɛboro baako, na ntoatoamu baako yɛ baako pɛ sync: wɔamfa biara anni dwuma. Fa ntoatoamu ka ho ma emu biara, anaa yi deɛ aka no."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "More than one collection is called “%(name)s”. Choose one of them, by its address, instead of by name."
-msgstr ""
+msgstr "Collection a ɛboro baako din de “%(name)s”. Fa ne address paw emu baako, na ɛnyɛ ne din."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Never write to the server — not even to make the address book, the calendar or the task list. Contacts, interviews and reminders still come in; nothing goes out."
-msgstr ""
+msgstr "Ntwerɛ hwee nkɔ server no so da — mpo sɛ wɔde bɛyɛ address book, kalenda anaa nnwuma nketewa list no a. Nkitahodifoɔ, interview ne nkaebɔ da so ba mu; hwee nkɔ abɔnten."
 
 #: src/postulo_dav/sync.py
 msgid "None"
-msgstr ""
+msgstr "Hwee"
 
 #: src/postulo_dav/sync.py
 msgid "None of the chosen collections is on the server."
-msgstr ""
+msgstr "Collection a wɔpaweɛ no mu biara nni server no so."
 
 #: src/postulo_dav/sync.py
 msgid "numbers"
-msgstr ""
+msgstr "nɔma ahodoɔ"
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Over http:// the password goes across the network in the clear, and “%(host)s” is not an address on your own network. Use https://."
-msgstr ""
+msgstr "Sɛ wode http:// di dwuma a, password no fa network no so a encryption mmɔ ho ban, na “%(host)s” nyɛ address a ɛwɔ wo ara wo network so. Fa https:// di dwuma."
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py src/postulo_dav/sync.py
 msgid "Password or app password"
-msgstr ""
+msgstr "Password anaa app password"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Press Look on the server, then choose one address book, one calendar and one task list. Only those are read or written, and a mode set here is Postulo's word, not the server's lock: an app password cannot be narrowed to one collection. Whole collections sync."
-msgstr ""
+msgstr "Mia “Hwehwɛ wɔ server no so”, na paw address book baako, kalenda baako ne nnwuma nketewa list baako. Ɛno nko ara na wɔkenkan anaa wɔtwerɛ mu, na mode a wɔhyehyɛ wɔ ha yɛ Postulo bɔhyɛ, ɛnyɛ server no ahyeɛ: wɔntumi mma app password nyɛ adwuma wɔ collection baako nko ara so. Wɔyɛ collection no nyinaa sync."
 
 #: src/postulo_dav/sync.py
 msgid "Read and write"
-msgstr ""
+msgstr "Kenkan ne twerɛ"
 
 #: src/postulo_dav/sync.py
 msgid "read and write"
-msgstr ""
+msgstr "kenkan ne twerɛ"
 
 #: src/postulo_dav/sync.py
 msgid "Read only"
-msgstr ""
+msgstr "Kenkan nko ara"
 
 #: src/postulo_dav/sync.py
 msgid "read only"
-msgstr ""
+msgstr "kenkan nko ara"
 
 #: src/postulo_dav/sync.py
 msgid "Read only is on, so nothing is made: create it on the server, or name one that is already there."
-msgstr ""
+msgstr "Wɔasɔ “Kenkan nko ara”, enti wɔnyɛ hwee: yɛ no wɔ server no so, anaa bɔ deɛ ɛwɔ hɔ dada din."
 
 #: src/postulo_dav/sync.py
 msgid "Read only on the server"
-msgstr ""
+msgstr "Kenkan nko ara wɔ server no so"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Reminders were not synced: the task list could not be used. %(why)s"
-msgstr ""
+msgstr "Wɔanyɛ nkaebɔ sync: wɔantumi amfa nnwuma nketewa list no anni dwuma. %(why)s"
 
 #: src/postulo_dav/sync.py
 msgid "Send companies"
-msgstr ""
+msgstr "Mane nnwumakuo"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Send contacts"
-msgstr ""
+msgstr "Mane nkitahodifoɔ"
 
 #: src/postulo_dav/sync.py
 msgid "Send my own card"
-msgstr ""
+msgstr "Mane me ara me card"
 
 #: src/postulo_dav/sync.py
 msgid "Server address"
-msgstr ""
+msgstr "Server address"
 
 #: src/postulo_dav/backup.py
+#, fuzzy
 msgid "Stored encrypted. It opens a folder of every account's backups, and deleting is how old ones are removed: use one that reaches only this folder, such as a Hetzner Storage Box sub-account or an account made for backups, and nothing else."
-msgstr ""
+msgstr "Wɔde encryption bɔ ho ban kora. Ɛbue account biara backup folder, na popa na wɔde yi dada no firi hɔ: fa deɛ ɛduru folder yi nko ara mu di dwuma, te sɛ Hetzner Storage Box sub-account anaa account a wɔyɛ maa backup nko ara."
 
 #: src/postulo_dav/store.py
+#, fuzzy
 msgid "Stored encrypted. Most servers cannot narrow a password to one folder; a Nextcloud public share that allows uploads, or a Hetzner Storage Box sub-account, can."
-msgstr ""
+msgstr "Wɔde encryption bɔ ho ban kora. Server dodoɔ no ara ntumi mma password nyɛ adwuma wɔ folder baako nko ara mu; Nextcloud public share a ɛma kwan ma wɔde fael hyɛ mu, anaa Hetzner Storage Box sub-account deɛ, ɛbɛtumi."
 
 #: src/postulo_dav/sync.py
 msgid "task list"
-msgstr ""
+msgstr "nnwuma nketewa list"
 
 #: src/postulo_dav/sync.py
 msgid "Task list"
-msgstr ""
+msgstr "Nnwuma nketewa list"
 
 #: src/postulo_dav/sync.py
 msgid "Task lists"
-msgstr ""
+msgstr "Nnwuma nketewa list ahodoɔ"
 
 #: src/postulo_dav/sync.py
 msgid "Tasks about applications"
-msgstr ""
+msgstr "Nnwuma nketewa a ɛfa adwumabisa ho"
 
 #: src/postulo_dav/sync.py
 msgid "That card has changed since it was listed."
-msgstr ""
+msgstr "Saa card no asesa firi berɛ a wɔde baa list no mu."
 
 #: src/postulo_dav/sync.py
 msgid "That card is not in the chosen address book."
-msgstr ""
+msgstr "Saa card no nni address book a wɔpaweɛ no mu."
 
 #: src/postulo_dav/sync.py
 msgid "That task has changed since it was listed."
-msgstr ""
+msgstr "Saa adwuma ketewa no asesa firi berɛ a wɔde baa list no mu."
 
 #: src/postulo_dav/sync.py
 msgid "That task is not in the chosen task list."
-msgstr ""
+msgstr "Saa adwuma ketewa no nni nnwuma nketewa list a wɔpaweɛ no mu."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "The %(kind)s is paired with an event that has an organizer, so it is read from the calendar and never written to it."
-msgstr ""
+msgstr "Wɔde %(kind)s no ne dwumadie a ɛwɔ nea ɔhyehyɛeɛ ayɛ pair, enti wɔkenkan firi kalenda no so na wɔntwerɛ nkɔ so da."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The %(kind)s on the calendar ends before it starts, so it was not moved."
-msgstr ""
+msgstr "%(kind)s a ɛwɔ kalenda no so no ba awieeɛ ansa na afiri aseɛ, enti wɔansesa ne berɛ."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The address book “%(name)s” is not on the server."
-msgstr ""
+msgstr "Address book “%(name)s” nni server no so."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The address must start with https:// — for example %(example)s."
-msgstr ""
+msgstr "Ɛsɛ sɛ address no firi aseɛ wɔ https:// — nhwɛsoɔ, %(example)s."
 
 #: src/postulo_dav/backup.py
 msgid "The backup is not in the folder after the upload."
-msgstr ""
+msgstr "Wɔde backup no hyɛɛ mu akyi no, ɛnni folder no mu."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The calendar “%(name)s” does not take events, so it was not used."
-msgstr ""
+msgstr "Kalenda “%(name)s” nnye dwumadie, enti wɔamfa anni dwuma."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The calendar “%(name)s” is not on the server."
-msgstr ""
+msgstr "Kalenda “%(name)s” nni server no so."
 
 #: src/postulo_dav/sync.py
 msgid "The card could not be read, so it was not changed."
-msgstr ""
+msgstr "Wɔantumi ankenkan card no, enti wɔansesa."
 
 #: src/postulo_dav/sync.py
 msgid "The card has no name to make a company of."
-msgstr ""
+msgstr "Card no nni din a wɔde bɛyɛ adwumakuo."
 
 #: src/postulo_dav/sync.py
 msgid "The card has no name to make a contact of."
-msgstr ""
+msgstr "Card no nni din a wɔde bɛyɛ nkitahodini."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "The collection “%(href)s” is no longer on the server. It was not made again; choose another, or let it go."
-msgstr ""
+msgstr "Collection “%(href)s” nni server no so bio. Wɔansan anyɛ; paw foforɔ, anaa yi firi hɔ."
 
 #: src/postulo_dav/sync.py
 msgid "The first sync will make what is missing."
-msgstr ""
+msgstr "Sync a ɛdi kan no bɛyɛ deɛ ɛnni hɔ no."
 
 #: src/postulo_dav/files.py
 #, python-format
 msgid "The folder %(path)s could not be made: the folder above it is not there."
-msgstr ""
+msgstr "Wɔantumi anyɛ folder %(path)s: folder a ɛwɔ n'atifi no nni hɔ."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder %(path)s is not there on the server. Make it there first: Postulo does not make the folder the backups are kept in."
-msgstr ""
+msgstr "Folder %(path)s nni server no so. Di kan yɛ no wɔ hɔ: Postulo nyɛ folder a wɔkora backup ahodoɔ no wɔ mu no."
 
 #: src/postulo_dav/store.py
 #, python-format
 msgid "The folder %(path)s is not there on the server. Make it there first: Postulo makes only the folders below it."
-msgstr ""
+msgstr "Folder %(path)s nni server no so. Di kan yɛ no wɔ hɔ: folder a ɛwɔ n'aseɛ nko ara na Postulo yɛ."
 
 #: src/postulo_dav/store.py
 #, python-format
 msgid "The folder %(path)s is there, with %(count)d items in it."
-msgstr ""
+msgstr "Folder %(path)s wɔ hɔ, na nneɛma %(count)d wɔ mu."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder %(path)s is there, with %(count)d of Postulo's backups in it."
-msgstr ""
+msgstr "Folder %(path)s wɔ hɔ, na Postulo backup %(count)d wɔ mu."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder has room for %(free)s and the backup needs %(needed)s, so nothing was sent."
-msgstr ""
+msgstr "Folder no wɔ kwan ma %(free)s na backup no hia %(needed)s, enti wɔammane hwee."
 
 #: src/postulo_dav/backup.py
-#, python-format
+#, fuzzy, python-format
 msgid "The folder holds %(found)d bytes of it and the backup is %(size)d: not confirmed."
-msgstr ""
+msgstr "Folder no kura ne byte %(found)d na backup no yɛ %(size)d: wɔnsii so dua."
 
 #: src/postulo_dav/files.py
 msgid "The folder is full: the server has no room for the file."
-msgstr ""
+msgstr "Folder no ayɛ ma: server no nni kwan ma fael no."
 
 #: src/postulo_dav/store.py
+#, fuzzy
 msgid "The folder's full address, which has to exist. On Nextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Postulo makes the folders below it as it needs them and never writes outside it."
-msgstr ""
+msgstr "Folder no address nyinaa, a ɛsɛ sɛ ɛwɔ hɔ dada. Wɔ Nextcloud so: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Postulo yɛ folder a ɛwɔ n'aseɛ berɛ a ɛhia, na ɛntwerɛ hwee wɔ n'akyi da."
 
 #: src/postulo_dav/backup.py
+#, fuzzy
 msgid "The folder's full address, which has to exist. On Nextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Use a folder for the archives alone."
-msgstr ""
+msgstr "Folder no address nyinaa, a ɛsɛ sɛ ɛwɔ hɔ dada. Wɔ Nextcloud so: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Fa folder a ɛwɔ hɔ ma archive fael nko ara di dwuma."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server answered HTTP %(status)d for %(method)s %(path)s."
-msgstr ""
+msgstr "Server no buaa HTTP %(status)d maa %(method)s %(path)s."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The server does not let you write to “%(name)s”: read only."
-msgstr ""
+msgstr "Server no mma wo kwan sɛ wotwerɛ “%(name)s” mu: kenkan nko ara."
 
 #: src/postulo_dav/dav.py
+#, fuzzy
 msgid "The server does not name a calendar home."
-msgstr ""
+msgstr "Server no nkyerɛ baabi a kalenda ahodoɔ no wɔ."
 
 #: src/postulo_dav/dav.py
+#, fuzzy
 msgid "The server does not name an address book home."
-msgstr ""
+msgstr "Server no nkyerɛ baabi a address book ahodoɔ no wɔ."
 
 #: src/postulo_dav/backup.py
 msgid "The server does not say how big the file is, so it cannot confirm."
-msgstr ""
+msgstr "Server no nkyerɛ fael no kɛseɛ, enti ɛntumi nsi so dua."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server does not say where the %(kind)s account is."
-msgstr ""
+msgstr "Server no nkyerɛ baabi a %(kind)s account no wɔ."
 
 #: src/postulo_dav/sync.py
 msgid "The server does not say whether it may be written"
-msgstr ""
+msgstr "Server no nkyerɛ sɛ wɔbɛtumi atwerɛ mu anaa"
 
 #: src/postulo_dav/dav.py
-#, python-format
+#, fuzzy, python-format
 msgid "The server pointed to an address outside its own (%(host)s); it was not followed."
-msgstr ""
+msgstr "Server no kyerɛɛ address a ɛnyɛ ne dea (%(host)s); wɔanni akyire."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server redirected %(path)s too many times."
-msgstr ""
+msgstr "Server no yɛɛ %(path)s redirect mpɛn pii dodo."
 
 #: src/postulo_dav/files.py
+#, fuzzy
 msgid "The server redirected an upload, which is not followed."
-msgstr ""
+msgstr "Server no yɛɛ fael a wɔde rehyɛ mu no redirect, na wɔnni redirect akyire."
 
 #: src/postulo_dav/dav.py
 msgid "The server refused the user name or password."
-msgstr ""
+msgstr "Server no apo username no anaa password no."
 
 #: src/postulo_dav/sync.py
 msgid "The server would not make a task list, so it may not keep tasks."
-msgstr ""
+msgstr "Server no ampene so sɛ ɛbɛyɛ nnwuma nketewa list, enti ebia ɛnkora nnwuma nketewa."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "The server's address, e.g. https://cloud.example.org, or the address of its DAV service where it lives under a path, e.g. https://example.org/dav.php/. Postulo finds the address book and calendar homes from there."
-msgstr ""
+msgstr "Server no address, te sɛ https://cloud.example.org, anaa ne DAV service address sɛ ɛwɔ path bi ase a, te sɛ https://example.org/dav.php/. Postulo firi hɔ hwehwɛ baabi a address book ne kalenda ahodoɔ no wɔ."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server's answer could not be read: %(error)s"
-msgstr ""
+msgstr "Wɔantumi ankenkan server no mmuaeɛ: %(error)s"
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server's answer for %(path)s was too large or too slow, and was not read."
-msgstr ""
+msgstr "Server no mmuaeɛ ma %(path)s so dodo anaa ɛkyɛree dodo, enti wɔankenkan."
 
 #: src/postulo_dav/sync.py
 msgid "The task could not be read, so it was not changed."
-msgstr ""
+msgstr "Wɔantumi ankenkan adwuma ketewa no, enti wɔansesa."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task for “%(name)s” was removed from the task list; the reminder was kept."
-msgstr ""
+msgstr "Wɔayi adwuma ketewa a ɛfa “%(name)s” ho no afiri nnwuma nketewa list no mu; wɔakora nkaebɔ no."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "The task has no due time to make a reminder of."
-msgstr ""
+msgstr "Adwuma ketewa no nni berɛ a ɛtwa toɔ a wɔde bɛyɛ nkaebɔ."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task list “%(name)s” is not on the server."
-msgstr ""
+msgstr "Nnwuma nketewa list “%(name)s” nni server no so."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "The task “%(name)s” has no due time, so it was not made a reminder."
-msgstr ""
+msgstr "Adwuma ketewa “%(name)s” nni berɛ a ɛtwa toɔ, enti wɔamfa anyɛ nkaebɔ."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task “%(name)s” was removed from the task list; it is not made again."
-msgstr ""
+msgstr "Wɔayi adwuma ketewa “%(name)s” afiri nnwuma nketewa list no mu; wɔnsan nyɛ bio."
 
 #: src/postulo_dav/backup.py
+#, fuzzy
 msgid "The time for this upload ran out."
-msgstr ""
+msgstr "Berɛ a wɔde maeɛ sɛ wɔde fael yi hyɛ mu no asa."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The time of the %(kind)s on the calendar could not be used (%(why)s), so it was not moved."
-msgstr ""
+msgstr "Wɔantumi amfa %(kind)s a ɛwɔ kalenda no so no berɛ anni dwuma (%(why)s), enti wɔansesa ne berɛ."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The time of the task “%(name)s” could not be used (%(why)s), so the reminder was not moved."
-msgstr ""
+msgstr "Wɔantumi amfa adwuma ketewa “%(name)s” berɛ no anni dwuma (%(why)s), enti wɔansesa nkaebɔ no berɛ."
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py
 #, python-format
 msgid "There is room for %(size)s more."
-msgstr ""
+msgstr "Kwan da so wɔ hɔ ma %(size)s."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "This collection is read only here, so a %(method)s was not sent."
-msgstr ""
+msgstr "Collection yi yɛ kenkan nko ara wɔ ha, enti wɔammane %(method)s."
 
 #: src/postulo_dav/store.py
 #, python-format
 msgid "Too many files already have the name %(name)s in that folder."
-msgstr ""
+msgstr "Fael pii dodo wɔ saa folder no mu a wɔn din de %(name)s dada."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Used only while no collection is chosen below. A name or an address of a calendar; one that is not there is made by the first sync, unless read only is on. The whole calendar syncs, and a name two calendars share is refused."
-msgstr ""
+msgstr "Wɔde di dwuma berɛ a wɔmpaw collection biara wɔ aseɛ ha nko ara. Kalenda bi din anaa ne address; sɛ ɛnni hɔ a, sync a ɛdi kan no yɛ, gye sɛ wɔasɔ “Kenkan nko ara”. Wɔyɛ kalenda no nyinaa sync, na wɔnnye din a kalenda mmienu kura."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Used only while no collection is chosen below. A name or an address of a task list to keep your reminders in; blank, and none is used. A name that is not there is made by the first sync, unless read only is on. Needs a server that keeps tasks."
-msgstr ""
+msgstr "Wɔde di dwuma berɛ a wɔmpaw collection biara wɔ aseɛ ha nko ara. Nnwuma nketewa list a wode wo nkaebɔ bɛsie mu din anaa ne address; mfa hwee nhyɛ mu a, wɔmfa biara nni dwuma. Din a ɛnni hɔ no, sync a ɛdi kan no yɛ, gye sɛ wɔasɔ “Kenkan nko ara”. Ɛhia server a ɛkora nnwuma nketewa."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Used only while no collection is chosen below. A name or an address of an address book; one that is not there is made by the first sync, unless read only is on. The whole address book syncs, and a name two address books share is refused."
-msgstr ""
+msgstr "Wɔde di dwuma berɛ a wɔmpaw collection biara wɔ aseɛ ha nko ara. Address book bi din anaa ne address; sɛ ɛnni hɔ a, sync a ɛdi kan no yɛ, gye sɛ wɔasɔ “Kenkan nko ara”. Wɔyɛ address book no nyinaa sync, na wɔnnye din a address book mmienu kura."
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py src/postulo_dav/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Username"
 
 #: src/postulo_dav/sync.py
 msgid "web addresses"
-msgstr ""
+msgstr "intanɛt address ahodoɔ"
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py
 msgid "WebDAV folder"
-msgstr ""
+msgstr "WebDAV folder"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Which contacts get a card in the address book. Cards already there stay, and nothing more is sent to them while this is off."
-msgstr ""
+msgstr "Nkitahodifoɔ a wɔnya card wɔ address book no mu. Card a ɛwɔ hɔ dada no tena hɔ, na sɛ wɔadum yei a, wɔmmane hwee nka ho."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Write each company as a card of its own (a company card, with its name and website), kept in step with the company."
-msgstr ""
+msgstr "Twerɛ adwumakuo biara sɛ card a ɛyɛ ne dea (adwumakuo card, a ne din ne ne wɛbsaet wɔ so), na ɛne adwumakuo no kɔ prɛko pɛ."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Write your own details to a card of its own, one way: a change on the phone never reaches your profile."
-msgstr ""
+msgstr "Twerɛ wo ara wo ho nsɛm gu card a ɛyɛ ne dea so, ɔfa baako: nsesaeɛ a ɛwɔ fon no so nnuru wo profile so da."
 
 #: src/postulo_dav/sync.py
 msgid "your own card"
-msgstr ""
+msgstr "wo ara wo card"
 
 #: src/postulo_dav/sync.py
 msgid "Your own card was not sent: your profile has no name."
-msgstr ""
+msgstr "Wɔammane wo ara wo card no: din biara nni wo profile so."
 
 #: src/postulo_dav/sync.py
 msgid "Your own card was removed from the address book; kept."
-msgstr ""
+msgstr "Wɔayi wo ara wo card afiri address book no mu; wɔakora wɔ ha."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(href)s” could not be read: %(error)s"
-msgstr ""
+msgstr "Wɔantumi ankenkan “%(href)s”: %(error)s"
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "“%(name)s” changed here, but changed on the phone later; took theirs."
-msgstr ""
+msgstr "“%(name)s” sesaeɛ wɔ ha, nanso akyire yi ɛsesaeɛ wɔ fon no so; wɔafa fon no dea."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” changed on both sides at once; next run decides."
-msgstr ""
+msgstr "“%(name)s” asesa wɔ afa mmienu no nyinaa prɛko pɛ; sync a ɛdi hɔ no bɛsi gyinaeɛ."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "“%(name)s” changed on both sides, and the card from the phone gives no time: the phone's version was taken."
-msgstr ""
+msgstr "“%(name)s” asesa wɔ afa mmienu no nyinaa, na card a ɛfiri fon no so no nkyerɛ berɛ biara: wɔafa fon no version no."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "“%(name)s” changed on the phone, but changed here later; kept ours."
-msgstr ""
+msgstr "“%(name)s” sesaeɛ wɔ fon no so, nanso akyire yi ɛsesaeɛ wɔ ha; wɔakora ha dea."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” could not be made into an interview: %(why)s"
-msgstr ""
+msgstr "Wɔantumi amfa “%(name)s” anyɛ interview: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” could not be made into an interview: its time cannot be read."
-msgstr ""
+msgstr "Wɔantumi amfa “%(name)s” anyɛ interview: wɔntumi nkenkan ne berɛ."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is not a calendar."
-msgstr ""
+msgstr "“%(name)s” nyɛ kalenda."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is not a task list."
-msgstr ""
+msgstr "“%(name)s” nyɛ nnwuma nketewa list."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is not an address book."
-msgstr ""
+msgstr "“%(name)s” nyɛ address book."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "“%(name)s” is shared with you to read only; the change on the phone was not applied."
-msgstr ""
+msgstr "Wɔakyɛ “%(name)s” ama wo sɛ kenkan nko ara; wɔamfa nsesaeɛ a ɛwɔ fon no so no anni dwuma."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” moved to another address on the server; still paired."
-msgstr ""
+msgstr "“%(name)s” kɔɔ address foforɔ so wɔ server no so; wɔda so ayɛ pair."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” was not changed from the card: %(why)s"
-msgstr ""
+msgstr "Wɔamfa card no ansesa “%(name)s”: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” was removed from the address book; kept here."
-msgstr ""
+msgstr "Wɔayi “%(name)s” afiri address book no mu; wɔakora wɔ ha."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” was skipped: %(reason)s"
-msgstr ""
+msgstr "Wɔagya “%(name)s”: %(reason)s"
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "“%(name)s”: %(what)s on the card were not taken, so that none kept here is lost."
-msgstr ""
+msgstr "“%(name)s”: wɔamfa %(what)s a ɛwɔ card no so, sɛdeɛ ɛbɛyɛ a deɛ wɔakora wɔ ha biara renyera."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: a number, address or web address on the card was not taken: %(why)s"
-msgstr ""
+msgstr "“%(name)s”: wɔamfa nɔma, address anaa intanɛt address bi a ɛwɔ card no so: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the email on the card was not taken: %(why)s"
-msgstr ""
+msgstr "“%(name)s”: wɔamfa email a ɛwɔ card no so no: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the number on the card is already held by another record here, so it was not taken."
-msgstr ""
+msgstr "“%(name)s”: twerɛtohɔ foforɔ wɔ nɔma a ɛwɔ card no so no dada wɔ ha, enti wɔamfa."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the number on the card was not taken."
-msgstr ""
+msgstr "“%(name)s”: wɔamfa nɔma a ɛwɔ card no so no."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the web address on the card is not a web address, so it was not taken."
-msgstr ""
+msgstr "“%(name)s”: intanɛt address a ɛwɔ card no so no nyɛ intanɛt address, enti wɔamfa."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the web address on the card was not taken."
-msgstr ""
+msgstr "“%(name)s”: wɔamfa intanɛt address a ɛwɔ card no so no."

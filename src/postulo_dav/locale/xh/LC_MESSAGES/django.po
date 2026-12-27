@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-dav\n"
-"PO-Revision-Date: 2026-10-22 21:55+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-25 17:48+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Xhosa <https://translate.tiagoagueda.com/projects/postulo/plugin-dav/xh/>\n"
 "Language: xh\n"
 "MIME-Version: 1.0\n"
@@ -15,754 +15,767 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d collection chosen"
 msgid_plural "%(count)d collections chosen"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kukhethwe ingqokelela e-%(count)d"
+msgstr[1] "Kukhethwe iingqokelela ezi-%(count)d"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d events on the calendar are not from Postulo and were left alone."
-msgstr ""
+msgstr "Imisitho emi-%(count)d ekwikhalenda ayiveli kwiPostulo kwaye ayichukunyiswanga."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d records are paired with something outside the chosen collection and were left alone."
-msgstr ""
+msgstr "Iirekhodi ezi-%(count)d zinxulunyaniswe nento engaphandle kwengqokelela ekhethiweyo kwaye azichukunyiswanga."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d records were not sent, because sending that kind is switched off."
-msgstr ""
+msgstr "Iirekhodi ezi-%(count)d azithunyelwanga, kuba ukuthunyelwa kolo hlobo kuvaliwe."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d task in the task list is not from Postulo and was left alone."
 msgid_plural "%(count)d tasks in the task list are not from Postulo and were left alone."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Umsetyenzana om-%(count)d okuluhlu lwemisetyenzana awuveli kwiPostulo kwaye awuchukunyiswanga."
+msgstr[1] "Imisetyenzana emi-%(count)d ekuluhlu lwemisetyenzana ayiveli kwiPostulo kwaye ayichukunyiswanga."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(kind)s removed from the calendar on another device; kept here."
-msgstr ""
+msgstr "Kususwe kwikhalenda kwesinye isixhobo: %(kind)s; kugcinwe apha."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "%(name)s is not one of the backups this destination keeps, so it was not deleted."
-msgstr ""
+msgstr "I-%(name)s ayikho phakathi kweekopi zogcino ezigcinwa kule ndawo, ngoko ke ayicinywanga."
 
 #: src/postulo_dav/sync.py
 msgid "(no company)"
-msgstr ""
+msgstr "(akukho nkampani)"
 
 #: src/postulo_dav/sync.py
 msgid "(no title)"
-msgstr ""
+msgstr "(akukho sihloko)"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "A card cannot be made into that."
-msgstr ""
+msgstr "Ikhadi alinakwenziwa loo nto."
 
 #: src/postulo_dav/sync.py
 msgid "A contact deleted here had been changed on the phone since the last sync. The card was left in the address book, and comes back as a contact on the next run."
-msgstr ""
+msgstr "Umqhagamshelwa ocinywe apha ebetshintshwe kwifowuni emva kongqamaniso lokugqibela. Ikhadi lishiywe kwincwadi yeedilesi, kwaye liza kubuya njengomqhagamshelwa kungqamaniso olulandelayo."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "A different file is already called %(name)s in the folder, and it was not overwritten."
-msgstr ""
+msgstr "Enye ifayile eyahlukileyo sele ibizwa ngokuthi %(name)s kwifolda, kwaye akubhalwanga ngaphezulu kwayo."
 
 #: src/postulo_dav/sync.py
 msgid "A reminder changed on both sides at once; next run decides."
-msgstr ""
+msgstr "Isikhumbuzi sitshintshe kumacala omabini ngaxeshanye; ungqamaniso olulandelayo luza kugqiba."
 
 #: src/postulo_dav/sync.py
 msgid "A reminder deleted here had been changed on the phone since the last sync. The task was left in the task list."
-msgstr ""
+msgstr "Isikhumbuzi esicinywe apha besitshintshwe kwifowuni emva kongqamaniso lokugqibela. Umsetyenzana ushiywe kuluhlu lwemisetyenzana."
 
 #: src/postulo_dav/dav.py src/postulo_dav/files.py
+#, fuzzy
 msgid "A request outside the chosen collections was not sent."
-msgstr ""
+msgstr "Isicelo esingaphandle kweengqokelela ezikhethiweyo asithunyelwanga."
 
 #: src/postulo_dav/sync.py
 msgid "A task changed on both sides at once; next run decides."
-msgstr ""
+msgstr "Umsetyenzana utshintshe kumacala omabini ngaxeshanye; ungqamaniso olulandelayo luza kugqiba."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "A task moved to another address; still paired."
-msgstr ""
+msgstr "Umsetyenzana uhanjiswe kwenye idilesi; usanxulunyanisiwe."
 
 #: src/postulo_dav/sync.py
 msgid "address book"
-msgstr ""
+msgstr "incwadi yeedilesi"
 
 #: src/postulo_dav/sync.py
 msgid "Address book"
-msgstr ""
+msgstr "Incwadi yeedilesi"
 
 #: src/postulo_dav/sync.py
 msgid "Address books"
-msgstr ""
+msgstr "Iincwadi zeedilesi"
 
 #: src/postulo_dav/sync.py
 msgid "addresses"
-msgstr ""
+msgstr "iidilesi"
 
 #: src/postulo_dav/store.py
 msgid "All in the folder, with descriptive names"
-msgstr ""
+msgstr "Zonke kwifolda, zinamagama achazayo"
 
 #: src/postulo_dav/sync.py
 msgid "All of them"
-msgstr ""
+msgstr "Zonke"
 
 #: src/postulo_dav/sync.py
 msgid "Also keep two tasks for each application in the task list: one to apply, which ticking sends to you as a suggestion, and one to hear back, which closes when the application ends. Reminders about an application sit under its open task."
-msgstr ""
+msgstr "Kwakhona gcina imisetyenzana emibini yesicelo ngasinye kuluhlu lwemisetyenzana: omnye wokufaka isicelo, othi xa uwuphawula uthunyelwe kuwe njengecebiso, nomnye wokufumana impendulo, ovalwayo xa isicelo siphelile. Izikhumbuzi ezimalunga nesicelo zihlala phantsi komsetyenzana waso ovulekileyo."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Also write the whole days of the Calendar page (application deadlines, closing dates of listings and dates an offer must be answered by) to the calendar as all-day events, one way: a change made on the phone is written over. Needs the instance to know its own address."
-msgstr ""
+msgstr "Kwakhona bhala iintsuku ezipheleleyo zephepha leKhalenda (imihla yokugqibela yezicelo, imihla yokuvala yezithuba nemihla ekufuneka kuphendulwe ngayo isiphakamiso somsebenzi) kwikhalenda njengemisitho yosuku lonke, kwicala elinye: utshintsho olwenziwe kwifowuni kubhalwa ngaphezulu kwalo. Kufuneka ufakelo lwazi idilesi yalo."
 
 #: src/postulo_dav/sync.py
 msgid "An app password where the server offers one. Stored encrypted."
-msgstr ""
+msgstr "Iphaswedi ye-app apho iseva iyinikezela khona. Igcinwa ifihlwe ngekhowudi."
 
 #: src/postulo_dav/sync.py
 msgid "An interview changed on both sides at once; next run decides."
-msgstr ""
+msgstr "Udliwano-ndlebe lutshintshe kumacala omabini ngaxeshanye; ungqamaniso olulandelayo luza kugqiba."
 
 #: src/postulo_dav/sync.py
 msgid "An interview deleted here had been changed on the phone since the last sync. The event was left on the calendar."
-msgstr ""
+msgstr "Udliwano-ndlebe olucinywe apha belutshintshwe kwifowuni emva kongqamaniso lokugqibela. Umsitho ushiywe kwikhalenda."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "An interview moved to another address on the calendar; still paired."
-msgstr ""
+msgstr "Udliwano-ndlebe luhanjiswe kwenye idilesi kwikhalenda; lusanxulunyanisiwe."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Apply to %(role)s at %(company)s"
-msgstr ""
+msgstr "Faka isicelo se-%(role)s kwa-%(company)s"
 
 #: src/postulo_dav/store.py
 msgid "By company and role, each in its own folder"
-msgstr ""
+msgstr "Ngenkampani nangesikhundla, nganye kwifolda yayo"
 
 #: src/postulo_dav/sync.py
 msgid "calendar"
-msgstr ""
+msgstr "ikhalenda"
 
 #: src/postulo_dav/sync.py
 msgid "Calendar"
-msgstr ""
+msgstr "Ikhalenda"
 
 #: src/postulo_dav/sync.py
 msgid "Calendars"
-msgstr ""
+msgstr "Iikhalenda"
 
 #: src/postulo_dav/sync.py
 msgid "Cancelled on the calendar."
-msgstr ""
+msgstr "Kurhoxisiwe kwikhalenda."
 
 #: src/postulo_dav/sync.py
 msgid "CardDAV and CalDAV"
-msgstr ""
+msgstr "ICardDAV neCalDAV"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Changed here on %(when)s: %(text)s"
-msgstr ""
+msgstr "Kutshintshwe apha ngo-%(when)s: %(text)s"
 
 #: src/postulo_dav/sync.py
 msgid "Changed here, but changed on the phone later; took theirs."
-msgstr ""
+msgstr "Kutshintshwe apha, kodwa kwatshintshwa kwifowuni kamva; kuthathwe okwefowuni."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Changed on the phone on %(when)s: %(text)s"
-msgstr ""
+msgstr "Kutshintshwe kwifowuni ngo-%(when)s: %(text)s"
 
 #: src/postulo_dav/sync.py
 msgid "Changed on the phone, but changed here later; kept ours."
-msgstr ""
+msgstr "Kutshintshwe kwifowuni, kodwa kwatshintshwa apha kamva; kugcinwe okwalapha."
 
 #: src/postulo_dav/sync.py
 msgid "Collections"
-msgstr ""
+msgstr "Iingqokelela"
 
 #: src/postulo_dav/sync.py
 msgid "Deadlines and dates"
-msgstr ""
+msgstr "Imihla yokugqibela neminye imihla"
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py
 msgid "Folder address"
-msgstr ""
+msgstr "Idilesi yefolda"
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Found the %(what)s “%(name)s” (%(how)s)."
-msgstr ""
+msgstr "Kufunyenwe %(what)s “%(name)s” (%(how)s)."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Found the address book “%(book)s” (%(book_href)s) and the calendar “%(calendar)s” (%(calendar_href)s)."
-msgstr ""
+msgstr "Kufunyenwe incwadi yeedilesi ethi “%(book)s” (%(book_href)s) nekhalenda ethi “%(calendar)s” (%(calendar_href)s)."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Found the task list “%(name)s” (%(href)s)."
-msgstr ""
+msgstr "Kufunyenwe uluhlu lwemisetyenzana oluthi “%(name)s” (%(href)s)."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "From the card “%(name)s”: %(details)s"
-msgstr ""
+msgstr "Kwikhadi elithi “%(name)s”: %(details)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Hear back from %(company)s about %(role)s"
-msgstr ""
+msgstr "Fumana impendulo kwa-%(company)s malunga ne-%(role)s"
 
 #: src/postulo_dav/store.py
 msgid "How files are arranged"
-msgstr ""
+msgstr "Indlela ezicwangciswe ngayo iifayile"
 
 #: src/postulo_dav/sync.py
 msgid "it could not be saved here"
-msgstr ""
+msgstr "ayikwazanga ukugcinwa apha"
 
 #: src/postulo_dav/sync.py
 msgid "it has no time zone"
-msgstr ""
+msgstr "ayinawo ummandla wexesha"
 
 #: src/postulo_dav/sync.py
 msgid "it is an all-day event"
-msgstr ""
+msgstr "ngumsitho wosuku lonke"
 
 #: src/postulo_dav/sync.py
 msgid "its address or identifier is too long"
-msgstr ""
+msgstr "idilesi okanye isichongi sayo side kakhulu"
 
 #: src/postulo_dav/sync.py
 msgid "its time cannot be read"
-msgstr ""
+msgstr "ixesha layo alinakufundwa"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "its time zone “%(zone)s” is not known here"
-msgstr ""
+msgstr "ummandla wayo wexesha othi “%(zone)s” awaziwa apha"
 
 #: src/postulo_dav/sync.py
 msgid "Marked as applied in the task list"
-msgstr ""
+msgstr "Kuphawulwe njengokufakwe isicelo kuluhlu lwemisetyenzana"
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "More than one %(what)s is chosen, and a connection syncs one: none was used. Add a connection for each, or let the others go."
-msgstr ""
+msgstr "Kukhethwe ngaphezu kwento enye yolu hlobo: %(what)s, kwaye ikhonekshini ingqamanisa enye: akukho nanye esetyenzisiweyo. Yongeza ikhonekshini yento nganye, okanye uzikhulule ezinye."
 
 #: src/postulo_dav/dav.py
-#, python-format
+#, fuzzy, python-format
 msgid "More than one collection is called “%(name)s”. Choose one of them, by its address, instead of by name."
-msgstr ""
+msgstr "Zingaphezu kwesinye iingqokelela ezibizwa ngokuthi “%(name)s”. Khetha enye yazo ngedilesi yayo, endaweni yegama."
 
 #: src/postulo_dav/sync.py
 msgid "Never write to the server — not even to make the address book, the calendar or the task list. Contacts, interviews and reminders still come in; nothing goes out."
-msgstr ""
+msgstr "Ungaze ubhale kwiseva — nokuba kukwenza incwadi yeedilesi, ikhalenda okanye uluhlu lwemisetyenzana. Abaqhagamshelwa, iindliwano-ndlebe nezikhumbuzi zisangena; akukho nto iphumayo."
 
 #: src/postulo_dav/sync.py
 msgid "None"
-msgstr ""
+msgstr "Akukho"
 
 #: src/postulo_dav/sync.py
 msgid "None of the chosen collections is on the server."
-msgstr ""
+msgstr "Akukho nanye kwiingqokelela ezikhethiweyo ekwiseva."
 
 #: src/postulo_dav/sync.py
 msgid "numbers"
-msgstr ""
+msgstr "iinombolo"
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Over http:// the password goes across the network in the clear, and “%(host)s” is not an address on your own network. Use https://."
-msgstr ""
+msgstr "Nge-http:// iphaswedi ihamba kwinethiwekhi ingafihlwanga, kwaye i-“%(host)s” ayiyodilesi yenethiwekhi yakho. Sebenzisa i-https://."
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py src/postulo_dav/sync.py
 msgid "Password or app password"
-msgstr ""
+msgstr "Iphaswedi okanye iphaswedi ye-app"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Press Look on the server, then choose one address book, one calendar and one task list. Only those are read or written, and a mode set here is Postulo's word, not the server's lock: an app password cannot be narrowed to one collection. Whole collections sync."
-msgstr ""
+msgstr "Cofa “Khangela kwiseva”, uze ukhethe incwadi yeedilesi ibe nye, ikhalenda ibe nye noluhlu lwemisetyenzana lube lunye. Kufundwa okanye kubhalwe kuphela kwezo, kwaye indlela esetwe apha lilizwi lePostulo, asingomqobo weseva: iphaswedi ye-app ayinakuncitshiselwa kwingqokelela enye. Kungqanyaniswa iingqokelela ezipheleleyo."
 
 #: src/postulo_dav/sync.py
 msgid "Read and write"
-msgstr ""
+msgstr "Ukufunda nokubhala"
 
 #: src/postulo_dav/sync.py
 msgid "read and write"
-msgstr ""
+msgstr "ukufunda nokubhala"
 
 #: src/postulo_dav/sync.py
 msgid "Read only"
-msgstr ""
+msgstr "Ukufunda kuphela"
 
 #: src/postulo_dav/sync.py
 msgid "read only"
-msgstr ""
+msgstr "ukufunda kuphela"
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Read only is on, so nothing is made: create it on the server, or name one that is already there."
-msgstr ""
+msgstr "“Ukufunda kuphela” kuvuliwe, ngoko ke akukho nto yenziwayo: yenze kwiseva, okanye uchaze enye esele ikhona."
 
 #: src/postulo_dav/sync.py
 msgid "Read only on the server"
-msgstr ""
+msgstr "Ukufunda kuphela kwiseva"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Reminders were not synced: the task list could not be used. %(why)s"
-msgstr ""
+msgstr "Izikhumbuzi azingqanyaniswanga: uluhlu lwemisetyenzana alukwazanga ukusetyenziswa. %(why)s"
 
 #: src/postulo_dav/sync.py
 msgid "Send companies"
-msgstr ""
+msgstr "Thumela iinkampani"
 
 #: src/postulo_dav/sync.py
 msgid "Send contacts"
-msgstr ""
+msgstr "Thumela abaqhagamshelwa"
 
 #: src/postulo_dav/sync.py
 msgid "Send my own card"
-msgstr ""
+msgstr "Thumela ikhadi lam"
 
 #: src/postulo_dav/sync.py
 msgid "Server address"
-msgstr ""
+msgstr "Idilesi yeseva"
 
 #: src/postulo_dav/backup.py
 msgid "Stored encrypted. It opens a folder of every account's backups, and deleting is how old ones are removed: use one that reaches only this folder, such as a Hetzner Storage Box sub-account or an account made for backups, and nothing else."
-msgstr ""
+msgstr "Igcinwa ifihlwe ngekhowudi. Ivula ifolda yeekopi zogcino zazo zonke ii-akhawunti, kwaye ukucima yindlela ezisuswa ngayo ezindala: sebenzisa enye efikelela kule folda kuphela, njenge-akhawunti engaphakathi ye-Hetzner Storage Box okanye i-akhawunti eyenzelwe iikopi zogcino, kwaye akukho nto yimbi."
 
 #: src/postulo_dav/store.py
 msgid "Stored encrypted. Most servers cannot narrow a password to one folder; a Nextcloud public share that allows uploads, or a Hetzner Storage Box sub-account, can."
-msgstr ""
+msgstr "Igcinwa ifihlwe ngekhowudi. Iiseva ezininzi azikwazi ukuncitshiselela iphaswedi kwifolda enye; isabelo sikawonke-wonke seNextcloud esivumela ukulayisha, okanye i-akhawunti engaphakathi ye-Hetzner Storage Box, ziyakwazi."
 
 #: src/postulo_dav/sync.py
 msgid "task list"
-msgstr ""
+msgstr "uluhlu lwemisetyenzana"
 
 #: src/postulo_dav/sync.py
 msgid "Task list"
-msgstr ""
+msgstr "Uluhlu lwemisetyenzana"
 
 #: src/postulo_dav/sync.py
 msgid "Task lists"
-msgstr ""
+msgstr "Izintlu zemisetyenzana"
 
 #: src/postulo_dav/sync.py
 msgid "Tasks about applications"
-msgstr ""
+msgstr "Imisetyenzana emalunga nezicelo"
 
 #: src/postulo_dav/sync.py
 msgid "That card has changed since it was listed."
-msgstr ""
+msgstr "Elo khadi litshintshile oko ladweliswayo."
 
 #: src/postulo_dav/sync.py
 msgid "That card is not in the chosen address book."
-msgstr ""
+msgstr "Elo khadi alikho kwincwadi yeedilesi ekhethiweyo."
 
 #: src/postulo_dav/sync.py
 msgid "That task has changed since it was listed."
-msgstr ""
+msgstr "Loo msetyenzana utshintshile oko wadweliswayo."
 
 #: src/postulo_dav/sync.py
 msgid "That task is not in the chosen task list."
-msgstr ""
+msgstr "Loo msetyenzana awukho kuluhlu lwemisetyenzana olukhethiweyo."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "The %(kind)s is paired with an event that has an organizer, so it is read from the calendar and never written to it."
-msgstr ""
+msgstr "%(kind)s: kunxulunyaniswe nomsitho onomququzeleli, ngoko ke kufundwa kwikhalenda kwaye akubhalwa kuyo nanini na."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "The %(kind)s on the calendar ends before it starts, so it was not moved."
-msgstr ""
+msgstr "%(kind)s kwikhalenda: kuphela phambi kokuba kuqale, ngoko ke akuhanjiswanga."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The address book “%(name)s” is not on the server."
-msgstr ""
+msgstr "Incwadi yeedilesi ethi “%(name)s” ayikho kwiseva."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The address must start with https:// — for example %(example)s."
-msgstr ""
+msgstr "Idilesi mayiqale ngo-https:// — umzekelo %(example)s."
 
 #: src/postulo_dav/backup.py
 msgid "The backup is not in the folder after the upload."
-msgstr ""
+msgstr "Ikopi yogcino ayikho kwifolda emva kokulayishwa."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The calendar “%(name)s” does not take events, so it was not used."
-msgstr ""
+msgstr "Ikhalenda ethi “%(name)s” ayiyamkeli imisitho, ngoko ke ayisetyenziswanga."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The calendar “%(name)s” is not on the server."
-msgstr ""
+msgstr "Ikhalenda ethi “%(name)s” ayikho kwiseva."
 
 #: src/postulo_dav/sync.py
 msgid "The card could not be read, so it was not changed."
-msgstr ""
+msgstr "Ikhadi alikwazanga ukufundwa, ngoko ke alitshintshwanga."
 
 #: src/postulo_dav/sync.py
 msgid "The card has no name to make a company of."
-msgstr ""
+msgstr "Ikhadi alinagama lokwenza inkampani."
 
 #: src/postulo_dav/sync.py
 msgid "The card has no name to make a contact of."
-msgstr ""
+msgstr "Ikhadi alinagama lokwenza umqhagamshelwa."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "The collection “%(href)s” is no longer on the server. It was not made again; choose another, or let it go."
-msgstr ""
+msgstr "Ingqokelela ethi “%(href)s” ayisekho kwiseva. Ayenziwanga kwakhona; khetha enye, okanye uyikhulule."
 
 #: src/postulo_dav/sync.py
 msgid "The first sync will make what is missing."
-msgstr ""
+msgstr "Ungqamaniso lokuqala luza kwenza oko kungekhoyo."
 
 #: src/postulo_dav/files.py
 #, python-format
 msgid "The folder %(path)s could not be made: the folder above it is not there."
-msgstr ""
+msgstr "Ifolda %(path)s ayikwazanga ukwenziwa: ifolda engaphezulu kwayo ayikho."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder %(path)s is not there on the server. Make it there first: Postulo does not make the folder the backups are kept in."
-msgstr ""
+msgstr "Ifolda %(path)s ayikho kwiseva. Yenze apho kuqala: iPostulo ayiyenzi ifolda ekugcinwa kuyo iikopi zogcino."
 
 #: src/postulo_dav/store.py
 #, python-format
 msgid "The folder %(path)s is not there on the server. Make it there first: Postulo makes only the folders below it."
-msgstr ""
+msgstr "Ifolda %(path)s ayikho kwiseva. Yenze apho kuqala: iPostulo yenza kuphela iifolda ezingaphantsi kwayo."
 
 #: src/postulo_dav/store.py
 #, python-format
 msgid "The folder %(path)s is there, with %(count)d items in it."
-msgstr ""
+msgstr "Ifolda %(path)s ikhona, inezinto ezi-%(count)d kuyo."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder %(path)s is there, with %(count)d of Postulo's backups in it."
-msgstr ""
+msgstr "Ifolda %(path)s ikhona, ineekopi zogcino zePostulo ezi-%(count)d kuyo."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder has room for %(free)s and the backup needs %(needed)s, so nothing was sent."
-msgstr ""
+msgstr "Ifolda inendawo engu-%(free)s kwaye ikopi yogcino idinga u-%(needed)s, ngoko ke akukho nto ithunyelweyo."
 
 #: src/postulo_dav/backup.py
-#, python-format
+#, fuzzy, python-format
 msgid "The folder holds %(found)d bytes of it and the backup is %(size)d: not confirmed."
-msgstr ""
+msgstr "Ifolda ineebhayithi ezi-%(found)d zayo kwaye ikopi yogcino ingu-%(size)d: akuqinisekiswanga."
 
 #: src/postulo_dav/files.py
 msgid "The folder is full: the server has no room for the file."
-msgstr ""
+msgstr "Ifolda izele: iseva ayinandawo yefayile."
 
 #: src/postulo_dav/store.py
 msgid "The folder's full address, which has to exist. On Nextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Postulo makes the folders below it as it needs them and never writes outside it."
-msgstr ""
+msgstr "Idilesi epheleleyo yefolda, ekufuneka ibe ikhona. KwiNextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. IPostulo yenza iifolda ezingaphantsi kwayo njengoko izidinga kwaye ayibhali nanini na ngaphandle kwayo."
 
 #: src/postulo_dav/backup.py
 msgid "The folder's full address, which has to exist. On Nextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Use a folder for the archives alone."
-msgstr ""
+msgstr "Idilesi epheleleyo yefolda, ekufuneka ibe ikhona. KwiNextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Sebenzisa ifolda yoovimba bodwa."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server answered HTTP %(status)d for %(method)s %(path)s."
-msgstr ""
+msgstr "Iseva iphendule nge-HTTP %(status)d ku-%(method)s %(path)s."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The server does not let you write to “%(name)s”: read only."
-msgstr ""
+msgstr "Iseva ayikuvumeli ukuba ubhale kwi-“%(name)s”: ukufunda kuphela."
 
 #: src/postulo_dav/dav.py
+#, fuzzy
 msgid "The server does not name a calendar home."
-msgstr ""
+msgstr "Iseva ayiyichazi indawo ephambili yeekhalenda."
 
 #: src/postulo_dav/dav.py
+#, fuzzy
 msgid "The server does not name an address book home."
-msgstr ""
+msgstr "Iseva ayiyichazi indawo ephambili yeencwadi zeedilesi."
 
 #: src/postulo_dav/backup.py
 msgid "The server does not say how big the file is, so it cannot confirm."
-msgstr ""
+msgstr "Iseva ayitsho ukuba ifayile inkulu kangakanani, ngoko ke ayinakuqinisekisa."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server does not say where the %(kind)s account is."
-msgstr ""
+msgstr "Iseva ayitsho ukuba iphi i-akhawunti ye-%(kind)s."
 
 #: src/postulo_dav/sync.py
 msgid "The server does not say whether it may be written"
-msgstr ""
+msgstr "Iseva ayitsho ukuba kunokubhalwa na kuyo"
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server pointed to an address outside its own (%(host)s); it was not followed."
-msgstr ""
+msgstr "Iseva yalathise kwidilesi engaphandle kweyayo (%(host)s); ayilandelwanga."
 
 #: src/postulo_dav/dav.py
-#, python-format
+#, fuzzy, python-format
 msgid "The server redirected %(path)s too many times."
-msgstr ""
+msgstr "Iseva ithumele i-%(path)s kwezinye iidilesi amaxesha amaninzi kakhulu."
 
 #: src/postulo_dav/files.py
+#, fuzzy
 msgid "The server redirected an upload, which is not followed."
-msgstr ""
+msgstr "Iseva ithumele ukulayisha kwenye idilesi, nto leyo engalandelwayo."
 
 #: src/postulo_dav/dav.py
 msgid "The server refused the user name or password."
-msgstr ""
+msgstr "Iseva iyalile igama lomsebenzisi okanye iphaswedi."
 
 #: src/postulo_dav/sync.py
 msgid "The server would not make a task list, so it may not keep tasks."
-msgstr ""
+msgstr "Iseva yalile ukwenza uluhlu lwemisetyenzana, ngoko ke isenokungayigcini imisetyenzana."
 
 #: src/postulo_dav/sync.py
 msgid "The server's address, e.g. https://cloud.example.org, or the address of its DAV service where it lives under a path, e.g. https://example.org/dav.php/. Postulo finds the address book and calendar homes from there."
-msgstr ""
+msgstr "Idilesi yeseva, umz. https://cloud.example.org, okanye idilesi yenkonzo yayo ye-DAV apho iphantsi kwendlela ethile, umz. https://example.org/dav.php/. IPostulo ifumana iindawo eziphambili zeencwadi zeedilesi nezeekhalenda isuka apho."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server's answer could not be read: %(error)s"
-msgstr ""
+msgstr "Impendulo yeseva ayikwazanga ukufundwa: %(error)s"
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server's answer for %(path)s was too large or too slow, and was not read."
-msgstr ""
+msgstr "Impendulo yeseva ye-%(path)s ibinkulu okanye icotha kakhulu, kwaye ayifundwanga."
 
 #: src/postulo_dav/sync.py
 msgid "The task could not be read, so it was not changed."
-msgstr ""
+msgstr "Umsetyenzana awukwazanga ukufundwa, ngoko ke awutshintshwanga."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task for “%(name)s” was removed from the task list; the reminder was kept."
-msgstr ""
+msgstr "Umsetyenzana we-“%(name)s” ususiwe kuluhlu lwemisetyenzana; isikhumbuzi sigciniwe."
 
 #: src/postulo_dav/sync.py
 msgid "The task has no due time to make a reminder of."
-msgstr ""
+msgstr "Umsetyenzana awunaxesha lokugqibela lokwenza isikhumbuzi."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task list “%(name)s” is not on the server."
-msgstr ""
+msgstr "Uluhlu lwemisetyenzana oluthi “%(name)s” alukho kwiseva."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task “%(name)s” has no due time, so it was not made a reminder."
-msgstr ""
+msgstr "Umsetyenzana othi “%(name)s” awunaxesha lokugqibela, ngoko ke awenziwanga isikhumbuzi."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task “%(name)s” was removed from the task list; it is not made again."
-msgstr ""
+msgstr "Umsetyenzana othi “%(name)s” ususiwe kuluhlu lwemisetyenzana; awuphindi wenziwe."
 
 #: src/postulo_dav/backup.py
 msgid "The time for this upload ran out."
-msgstr ""
+msgstr "Ixesha loku kulayisha liphelile."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "The time of the %(kind)s on the calendar could not be used (%(why)s), so it was not moved."
-msgstr ""
+msgstr "%(kind)s kwikhalenda: ixesha alikwazanga ukusetyenziswa (%(why)s), ngoko ke akuhanjiswanga."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The time of the task “%(name)s” could not be used (%(why)s), so the reminder was not moved."
-msgstr ""
+msgstr "Ixesha lomsetyenzana othi “%(name)s” alikwazanga ukusetyenziswa (%(why)s), ngoko ke isikhumbuzi asihanjiswanga."
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "There is room for %(size)s more."
-msgstr ""
+msgstr "Kusekho indawo ye-%(size)s ngaphezulu."
 
 #: src/postulo_dav/dav.py
-#, python-format
+#, fuzzy, python-format
 msgid "This collection is read only here, so a %(method)s was not sent."
-msgstr ""
+msgstr "Le ngqokelela yeyokufunda kuphela apha, ngoko ke i-%(method)s ayithunyelwanga."
 
 #: src/postulo_dav/store.py
 #, python-format
 msgid "Too many files already have the name %(name)s in that folder."
-msgstr ""
+msgstr "Zininzi kakhulu iifayile esele zinegama elithi %(name)s kuloo folda."
 
 #: src/postulo_dav/sync.py
 msgid "Used only while no collection is chosen below. A name or an address of a calendar; one that is not there is made by the first sync, unless read only is on. The whole calendar syncs, and a name two calendars share is refused."
-msgstr ""
+msgstr "Kusetyenziswa kuphela ngelixa kungekho ngqokelela ikhethiweyo ngezantsi. Igama okanye idilesi yekhalenda; leyo ingekhoyo yenziwa lungqamaniso lokuqala, ngaphandle kokuba “Ukufunda kuphela” kuvuliwe. Kungqanyaniswa ikhalenda yonke, kwaye igama elikwiikhalenda ezimbini liyaliwa."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Used only while no collection is chosen below. A name or an address of a task list to keep your reminders in; blank, and none is used. A name that is not there is made by the first sync, unless read only is on. Needs a server that keeps tasks."
-msgstr ""
+msgstr "Kusetyenziswa kuphela ngelixa kungekho ngqokelela ikhethiweyo ngezantsi. Igama okanye idilesi yoluhlu lwemisetyenzana oluza kugcina izikhumbuzi zakho; xa kungenanto, akukho nalunye olusetyenziswayo. Igama elingekhoyo lenziwa lungqamaniso lokuqala, ngaphandle kokuba “Ukufunda kuphela” kuvuliwe. Ifuna iseva egcina imisetyenzana."
 
 #: src/postulo_dav/sync.py
 msgid "Used only while no collection is chosen below. A name or an address of an address book; one that is not there is made by the first sync, unless read only is on. The whole address book syncs, and a name two address books share is refused."
-msgstr ""
+msgstr "Kusetyenziswa kuphela ngelixa kungekho ngqokelela ikhethiweyo ngezantsi. Igama okanye idilesi yencwadi yeedilesi; leyo ingekhoyo yenziwa lungqamaniso lokuqala, ngaphandle kokuba “Ukufunda kuphela” kuvuliwe. Kungqanyaniswa incwadi yeedilesi yonke, kwaye igama elikwiincwadi zeedilesi ezimbini liyaliwa."
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py src/postulo_dav/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Igama lomsebenzisi"
 
 #: src/postulo_dav/sync.py
 msgid "web addresses"
-msgstr ""
+msgstr "iidilesi zewebhu"
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py
 msgid "WebDAV folder"
-msgstr ""
+msgstr "Ifolda yeWebDAV"
 
 #: src/postulo_dav/sync.py
 msgid "Which contacts get a card in the address book. Cards already there stay, and nothing more is sent to them while this is off."
-msgstr ""
+msgstr "Abaqhagamshelwa abafumana ikhadi kwincwadi yeedilesi. Amakhadi asele ekho ayahlala, kwaye akusekho nto ithunyelwa kuwo ngelixa oku kuvaliwe."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Write each company as a card of its own (a company card, with its name and website), kept in step with the company."
-msgstr ""
+msgstr "Bhala inkampani nganye njengekhadi layo (ikhadi lenkampani, elinegama newebhusayithi yayo), eligcinwa lihambelana nenkampani."
 
 #: src/postulo_dav/sync.py
+#, fuzzy
 msgid "Write your own details to a card of its own, one way: a change on the phone never reaches your profile."
-msgstr ""
+msgstr "Bhala iinkcukacha zakho kwikhadi lazo, kwicala elinye: utshintsho olwenziwe kwifowuni alufiki nanini na kwiprofayile yakho."
 
 #: src/postulo_dav/sync.py
 msgid "your own card"
-msgstr ""
+msgstr "ikhadi lakho"
 
 #: src/postulo_dav/sync.py
 msgid "Your own card was not sent: your profile has no name."
-msgstr ""
+msgstr "Ikhadi lakho alithunyelwanga: iprofayile yakho ayinagama."
 
 #: src/postulo_dav/sync.py
 msgid "Your own card was removed from the address book; kept."
-msgstr ""
+msgstr "Ikhadi lakho lisuswe kwincwadi yeedilesi; ligciniwe."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(href)s” could not be read: %(error)s"
-msgstr ""
+msgstr "I-“%(href)s” ayikwazanga ukufundwa: %(error)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” changed here, but changed on the phone later; took theirs."
-msgstr ""
+msgstr "I-“%(name)s” itshintshwe apha, kodwa yatshintshwa kwifowuni kamva; kuthathwe eyefowuni."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” changed on both sides at once; next run decides."
-msgstr ""
+msgstr "I-“%(name)s” itshintshe kumacala omabini ngaxeshanye; ungqamaniso olulandelayo luza kugqiba."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” changed on both sides, and the card from the phone gives no time: the phone's version was taken."
-msgstr ""
+msgstr "I-“%(name)s” itshintshe kumacala omabini, kwaye ikhadi elivela kwifowuni alinaxesha: kuthathwe inguqulelo yefowuni."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” changed on the phone, but changed here later; kept ours."
-msgstr ""
+msgstr "I-“%(name)s” itshintshwe kwifowuni, kodwa yatshintshwa apha kamva; kugcinwe eyalapha."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” could not be made into an interview: %(why)s"
-msgstr ""
+msgstr "I-“%(name)s” ayikwazanga ukwenziwa udliwano-ndlebe: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” could not be made into an interview: its time cannot be read."
-msgstr ""
+msgstr "I-“%(name)s” ayikwazanga ukwenziwa udliwano-ndlebe: ixesha layo alinakufundwa."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is not a calendar."
-msgstr ""
+msgstr "I-“%(name)s” ayiyokhalenda."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is not a task list."
-msgstr ""
+msgstr "I-“%(name)s” ayiloluhlu lwemisetyenzana."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is not an address book."
-msgstr ""
+msgstr "I-“%(name)s” ayiyoncwadi yeedilesi."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "“%(name)s” is shared with you to read only; the change on the phone was not applied."
-msgstr ""
+msgstr "Kwabelwene nawe nge-“%(name)s” ukuze uyifunde kuphela; utshintsho olwenziwe kwifowuni alusetyenziswanga."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "“%(name)s” moved to another address on the server; still paired."
-msgstr ""
+msgstr "I-“%(name)s” ihanjiswe kwenye idilesi kwiseva; isanxulunyanisiwe."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” was not changed from the card: %(why)s"
-msgstr ""
+msgstr "I-“%(name)s” ayitshintshwanga ngokusuka kwikhadi: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” was removed from the address book; kept here."
-msgstr ""
+msgstr "I-“%(name)s” isuswe kwincwadi yeedilesi; igcinwe apha."
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "“%(name)s” was skipped: %(reason)s"
-msgstr ""
+msgstr "I-“%(name)s” itsityiwe: %(reason)s"
 
 #: src/postulo_dav/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "“%(name)s”: %(what)s on the card were not taken, so that none kept here is lost."
-msgstr ""
+msgstr "“%(name)s”: %(what)s kwikhadi azithathwanga, ukuze kungalahleki nanye egcinwe apha."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: a number, address or web address on the card was not taken: %(why)s"
-msgstr ""
+msgstr "“%(name)s”: inombolo, idilesi okanye idilesi yewebhu ekwikhadi ayithathwanga: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the email on the card was not taken: %(why)s"
-msgstr ""
+msgstr "“%(name)s”: i-imeyile ekwikhadi ayithathwanga: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the number on the card is already held by another record here, so it was not taken."
-msgstr ""
+msgstr "“%(name)s”: inombolo ekwikhadi sele ikwenye irekhodi apha, ngoko ke ayithathwanga."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the number on the card was not taken."
-msgstr ""
+msgstr "“%(name)s”: inombolo ekwikhadi ayithathwanga."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the web address on the card is not a web address, so it was not taken."
-msgstr ""
+msgstr "“%(name)s”: idilesi yewebhu ekwikhadi ayiyodilesi yewebhu, ngoko ke ayithathwanga."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the web address on the card was not taken."
-msgstr ""
+msgstr "“%(name)s”: idilesi yewebhu ekwikhadi ayithathwanga."

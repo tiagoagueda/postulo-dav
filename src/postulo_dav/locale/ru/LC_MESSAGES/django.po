@@ -4,767 +4,768 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-dav\n"
-"PO-Revision-Date: 2026-12-26 19:27+0000\n"
-"Last-Translator: Postulo contributors\n"
-"Language-Team: русский\n"
+"PO-Revision-Date: 2026-12-27 06:31+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
+"Language-Team: Russian <https://translate.tiagoagueda.com/projects/postulo/plugin-dav/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: postulo-messages\n"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d collection chosen"
 msgid_plural "%(count)d collections chosen"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "выбрана %(count)d коллекция"
+msgstr[1] "выбраны %(count)d коллекции"
+msgstr[2] "выбрано %(count)d коллекций"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d events on the calendar are not from Postulo and were left alone."
-msgstr ""
+msgstr "Событий в календаре, созданных не в Postulo: %(count)d. Они оставлены без изменений."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d records are paired with something outside the chosen collection and were left alone."
-msgstr ""
+msgstr "Записей, привязанных к чему-то за пределами выбранной коллекции: %(count)d. Они оставлены без изменений."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d records were not sent, because sending that kind is switched off."
-msgstr ""
+msgstr "Не отправлено записей: %(count)d. Отправка записей этого типа выключена."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(count)d task in the task list is not from Postulo and was left alone."
 msgid_plural "%(count)d tasks in the task list are not from Postulo and were left alone."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%(count)d задача в списке задач создана не в Postulo и оставлена без изменений."
+msgstr[1] "%(count)d задачи в списке задач созданы не в Postulo и оставлены без изменений."
+msgstr[2] "%(count)d задач в списке задач создано не в Postulo, они оставлены без изменений."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "%(kind)s removed from the calendar on another device; kept here."
-msgstr ""
+msgstr "%(kind)s: удалено из календаря на другом устройстве; здесь сохранено."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "%(name)s is not one of the backups this destination keeps, so it was not deleted."
-msgstr ""
+msgstr "%(name)s не входит в число резервных копий этого хранилища, поэтому файл не удалён."
 
 #: src/postulo_dav/sync.py
 msgid "(no company)"
-msgstr ""
+msgstr "(без компании)"
 
 #: src/postulo_dav/sync.py
 msgid "(no title)"
-msgstr ""
+msgstr "(без названия)"
 
 #: src/postulo_dav/sync.py
 msgid "A card cannot be made into that."
-msgstr ""
+msgstr "Из карточки нельзя создать такую запись."
 
 #: src/postulo_dav/sync.py
 msgid "A contact deleted here had been changed on the phone since the last sync. The card was left in the address book, and comes back as a contact on the next run."
-msgstr ""
+msgstr "Контакт, удалённый здесь, после последней синхронизации был изменён на телефоне. Карточка оставлена в адресной книге и при следующем запуске снова станет контактом."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "A different file is already called %(name)s in the folder, and it was not overwritten."
-msgstr ""
+msgstr "В папке уже есть другой файл с именем %(name)s; он не перезаписан."
 
 #: src/postulo_dav/sync.py
 msgid "A reminder changed on both sides at once; next run decides."
-msgstr ""
+msgstr "Напоминание изменено одновременно с обеих сторон; выбор будет сделан при следующем запуске."
 
 #: src/postulo_dav/sync.py
 msgid "A reminder deleted here had been changed on the phone since the last sync. The task was left in the task list."
-msgstr ""
+msgstr "Напоминание, удалённое здесь, после последней синхронизации было изменено на телефоне. Задача оставлена в списке задач."
 
 #: src/postulo_dav/dav.py src/postulo_dav/files.py
 msgid "A request outside the chosen collections was not sent."
-msgstr ""
+msgstr "Запрос за пределы выбранных коллекций не отправлен."
 
 #: src/postulo_dav/sync.py
 msgid "A task changed on both sides at once; next run decides."
-msgstr ""
+msgstr "Задача изменена одновременно с обеих сторон; выбор будет сделан при следующем запуске."
 
 #: src/postulo_dav/sync.py
 msgid "A task moved to another address; still paired."
-msgstr ""
+msgstr "Задача получила другой адрес; привязка сохранена."
 
 #: src/postulo_dav/sync.py
 msgid "address book"
-msgstr ""
+msgstr "адресная книга"
 
 #: src/postulo_dav/sync.py
 msgid "Address book"
-msgstr ""
+msgstr "Адресная книга"
 
 #: src/postulo_dav/sync.py
 msgid "Address books"
-msgstr ""
+msgstr "Адресные книги"
 
 #: src/postulo_dav/sync.py
 msgid "addresses"
-msgstr ""
+msgstr "адреса"
 
 #: src/postulo_dav/store.py
 msgid "All in the folder, with descriptive names"
-msgstr ""
+msgstr "Все в одной папке, с понятными именами"
 
 #: src/postulo_dav/sync.py
 msgid "All of them"
-msgstr ""
+msgstr "Все"
 
 #: src/postulo_dav/sync.py
 msgid "Also keep two tasks for each application in the task list: one to apply, which ticking sends to you as a suggestion, and one to hear back, which closes when the application ends. Reminders about an application sit under its open task."
-msgstr ""
+msgstr "Также держать в списке задач две задачи для каждого отклика: откликнуться (отметка о выполнении приходит вам как подсказка) и получить ответ (закрывается, когда отклик завершён). Напоминания об отклике располагаются под его открытой задачей."
 
 #: src/postulo_dav/sync.py
 msgid "Also write the whole days of the Calendar page (application deadlines, closing dates of listings and dates an offer must be answered by) to the calendar as all-day events, one way: a change made on the phone is written over. Needs the instance to know its own address."
-msgstr ""
+msgstr "Также записывать в календарь события на весь день со страницы «Календарь» (крайние сроки откликов, даты закрытия вакансий и сроки ответа на офферы), только в одну сторону: изменение, сделанное на телефоне, перезаписывается. Для этого экземпляр должен знать свой адрес."
 
 #: src/postulo_dav/sync.py
 msgid "An app password where the server offers one. Stored encrypted."
-msgstr ""
+msgstr "Пароль приложения, если сервер поддерживает такие пароли. Хранится в зашифрованном виде."
 
 #: src/postulo_dav/sync.py
 msgid "An interview changed on both sides at once; next run decides."
-msgstr ""
+msgstr "Собеседование изменено одновременно с обеих сторон; выбор будет сделан при следующем запуске."
 
 #: src/postulo_dav/sync.py
 msgid "An interview deleted here had been changed on the phone since the last sync. The event was left on the calendar."
-msgstr ""
+msgstr "Собеседование, удалённое здесь, после последней синхронизации было изменено на телефоне. Событие оставлено в календаре."
 
 #: src/postulo_dav/sync.py
 msgid "An interview moved to another address on the calendar; still paired."
-msgstr ""
+msgstr "Событие собеседования получило в календаре другой адрес; привязка сохранена."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Apply to %(role)s at %(company)s"
-msgstr ""
+msgstr "Откликнуться: %(role)s, %(company)s"
 
 #: src/postulo_dav/store.py
 msgid "By company and role, each in its own folder"
-msgstr ""
+msgstr "По компаниям и должностям, в отдельных папках"
 
 #: src/postulo_dav/sync.py
 msgid "calendar"
-msgstr ""
+msgstr "календарь"
 
 #: src/postulo_dav/sync.py
 msgid "Calendar"
-msgstr ""
+msgstr "Календарь"
 
 #: src/postulo_dav/sync.py
 msgid "Calendars"
-msgstr ""
+msgstr "Календари"
 
 #: src/postulo_dav/sync.py
 msgid "Cancelled on the calendar."
-msgstr ""
+msgstr "Отменено в календаре."
 
 #: src/postulo_dav/sync.py
 msgid "CardDAV and CalDAV"
-msgstr ""
+msgstr "CardDAV и CalDAV"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Changed here on %(when)s: %(text)s"
-msgstr ""
+msgstr "Изменено здесь %(when)s: %(text)s"
 
 #: src/postulo_dav/sync.py
 msgid "Changed here, but changed on the phone later; took theirs."
-msgstr ""
+msgstr "Изменено здесь, но позже изменено на телефоне; взята версия с телефона."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Changed on the phone on %(when)s: %(text)s"
-msgstr ""
+msgstr "Изменено на телефоне %(when)s: %(text)s"
 
 #: src/postulo_dav/sync.py
 msgid "Changed on the phone, but changed here later; kept ours."
-msgstr ""
+msgstr "Изменено на телефоне, но позже изменено здесь; оставлена здешняя версия."
 
 #: src/postulo_dav/sync.py
 msgid "Collections"
-msgstr ""
+msgstr "Коллекции"
 
 #: src/postulo_dav/sync.py
 msgid "Deadlines and dates"
-msgstr ""
+msgstr "Крайние сроки и даты"
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py
 msgid "Folder address"
-msgstr ""
+msgstr "Адрес папки"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Found the %(what)s “%(name)s” (%(how)s)."
-msgstr ""
+msgstr "Найдено: %(what)s «%(name)s» (%(how)s)."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Found the address book “%(book)s” (%(book_href)s) and the calendar “%(calendar)s” (%(calendar_href)s)."
-msgstr ""
+msgstr "Найдены адресная книга «%(book)s» (%(book_href)s) и календарь «%(calendar)s» (%(calendar_href)s)."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Found the task list “%(name)s” (%(href)s)."
-msgstr ""
+msgstr "Найден список задач «%(name)s» (%(href)s)."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "From the card “%(name)s”: %(details)s"
-msgstr ""
+msgstr "Из карточки «%(name)s»: %(details)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Hear back from %(company)s about %(role)s"
-msgstr ""
+msgstr "Получить ответ: %(company)s, %(role)s"
 
 #: src/postulo_dav/store.py
 msgid "How files are arranged"
-msgstr ""
+msgstr "Как разложены файлы"
 
 #: src/postulo_dav/sync.py
 msgid "it could not be saved here"
-msgstr ""
+msgstr "не удалось сохранить здесь"
 
 #: src/postulo_dav/sync.py
 msgid "it has no time zone"
-msgstr ""
+msgstr "не указан часовой пояс"
 
 #: src/postulo_dav/sync.py
 msgid "it is an all-day event"
-msgstr ""
+msgstr "это событие на весь день"
 
 #: src/postulo_dav/sync.py
 msgid "its address or identifier is too long"
-msgstr ""
+msgstr "слишком длинный адрес или идентификатор"
 
 #: src/postulo_dav/sync.py
 msgid "its time cannot be read"
-msgstr ""
+msgstr "не удалось прочитать время"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "its time zone “%(zone)s” is not known here"
-msgstr ""
+msgstr "часовой пояс «%(zone)s» здесь неизвестен"
 
 #: src/postulo_dav/sync.py
 msgid "Marked as applied in the task list"
-msgstr ""
+msgstr "В списке задач отмечено, что отклик отправлен"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "More than one %(what)s is chosen, and a connection syncs one: none was used. Add a connection for each, or let the others go."
-msgstr ""
+msgstr "Выбрано несколько коллекций одного типа (%(what)s), а подключение синхронизирует только одну, поэтому ни одна не использована. Добавьте отдельное подключение для каждой или снимите выбор с лишних."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "More than one collection is called “%(name)s”. Choose one of them, by its address, instead of by name."
-msgstr ""
+msgstr "Название «%(name)s» есть у нескольких коллекций. Выберите одну из них по адресу, а не по названию."
 
 #: src/postulo_dav/sync.py
 msgid "Never write to the server — not even to make the address book, the calendar or the task list. Contacts, interviews and reminders still come in; nothing goes out."
-msgstr ""
+msgstr "Никогда ничего не записывать на сервер, даже чтобы создать адресную книгу, календарь или список задач. Контакты, собеседования и напоминания по-прежнему поступают сюда, но наружу ничего не отправляется."
 
 #: src/postulo_dav/sync.py
 msgid "None"
-msgstr ""
+msgstr "Ни одного"
 
 #: src/postulo_dav/sync.py
 msgid "None of the chosen collections is on the server."
-msgstr ""
+msgstr "Ни одной из выбранных коллекций нет на сервере."
 
 #: src/postulo_dav/sync.py
 msgid "numbers"
-msgstr ""
+msgstr "номера"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Over http:// the password goes across the network in the clear, and “%(host)s” is not an address on your own network. Use https://."
-msgstr ""
+msgstr "По http:// пароль передаётся по сети в открытом виде, а «%(host)s» — не адрес в вашей собственной сети. Используйте https://."
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py src/postulo_dav/sync.py
 msgid "Password or app password"
-msgstr ""
+msgstr "Пароль или пароль приложения"
 
 #: src/postulo_dav/sync.py
 msgid "Press Look on the server, then choose one address book, one calendar and one task list. Only those are read or written, and a mode set here is Postulo's word, not the server's lock: an app password cannot be narrowed to one collection. Whole collections sync."
-msgstr ""
+msgstr "Нажмите «Искать на сервере», затем выберите одну адресную книгу, один календарь и один список задач. Читаются и записываются только они, но заданный здесь режим соблюдает Postulo, а не обеспечивает сервер: пароль приложения нельзя ограничить одной коллекцией. Коллекции синхронизируются целиком."
 
 #: src/postulo_dav/sync.py
 msgid "Read and write"
-msgstr ""
+msgstr "Чтение и запись"
 
 #: src/postulo_dav/sync.py
 msgid "read and write"
-msgstr ""
+msgstr "чтение и запись"
 
 #: src/postulo_dav/sync.py
 msgid "Read only"
-msgstr ""
+msgstr "Только чтение"
 
 #: src/postulo_dav/sync.py
 msgid "read only"
-msgstr ""
+msgstr "только чтение"
 
 #: src/postulo_dav/sync.py
 msgid "Read only is on, so nothing is made: create it on the server, or name one that is already there."
-msgstr ""
+msgstr "Включён режим «Только чтение», поэтому ничего не создаётся: создайте коллекцию на сервере или укажите название уже существующей."
 
 #: src/postulo_dav/sync.py
 msgid "Read only on the server"
-msgstr ""
+msgstr "На сервере только чтение"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "Reminders were not synced: the task list could not be used. %(why)s"
-msgstr ""
+msgstr "Напоминания не синхронизированы: не удалось использовать список задач. %(why)s"
 
 #: src/postulo_dav/sync.py
 msgid "Send companies"
-msgstr ""
+msgstr "Отправлять компании"
 
 #: src/postulo_dav/sync.py
 msgid "Send contacts"
-msgstr ""
+msgstr "Отправлять контакты"
 
 #: src/postulo_dav/sync.py
 msgid "Send my own card"
-msgstr ""
+msgstr "Отправлять мою карточку"
 
 #: src/postulo_dav/sync.py
 msgid "Server address"
-msgstr ""
+msgstr "Адрес сервера"
 
 #: src/postulo_dav/backup.py
 msgid "Stored encrypted. It opens a folder of every account's backups, and deleting is how old ones are removed: use one that reaches only this folder, such as a Hetzner Storage Box sub-account or an account made for backups, and nothing else."
-msgstr ""
+msgstr "Хранится в зашифрованном виде. Этот пароль открывает папку с резервными копиями всех учётных записей и позволяет удалять файлы: так убираются старые копии. Используйте пароль, который даёт доступ только к этой папке и ни к чему больше, например от субаккаунта Hetzner Storage Box или от учётной записи, созданной для резервных копий."
 
 #: src/postulo_dav/store.py
+#, fuzzy
 msgid "Stored encrypted. Most servers cannot narrow a password to one folder; a Nextcloud public share that allows uploads, or a Hetzner Storage Box sub-account, can."
-msgstr ""
+msgstr "Хранится в зашифрованном виде. Большинство серверов не позволяет ограничить пароль одной папкой; это возможно с общедоступной ссылкой Nextcloud, для которой разрешена загрузка файлов, или с субаккаунтом Hetzner Storage Box."
 
 #: src/postulo_dav/sync.py
 msgid "task list"
-msgstr ""
+msgstr "список задач"
 
 #: src/postulo_dav/sync.py
 msgid "Task list"
-msgstr ""
+msgstr "Список задач"
 
 #: src/postulo_dav/sync.py
 msgid "Task lists"
-msgstr ""
+msgstr "Списки задач"
 
 #: src/postulo_dav/sync.py
 msgid "Tasks about applications"
-msgstr ""
+msgstr "Задачи по откликам"
 
 #: src/postulo_dav/sync.py
 msgid "That card has changed since it was listed."
-msgstr ""
+msgstr "Эта карточка изменилась с момента получения списка."
 
 #: src/postulo_dav/sync.py
 msgid "That card is not in the chosen address book."
-msgstr ""
+msgstr "Этой карточки нет в выбранной адресной книге."
 
 #: src/postulo_dav/sync.py
 msgid "That task has changed since it was listed."
-msgstr ""
+msgstr "Эта задача изменилась с момента получения списка."
 
 #: src/postulo_dav/sync.py
 msgid "That task is not in the chosen task list."
-msgstr ""
+msgstr "Этой задачи нет в выбранном списке задач."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The %(kind)s is paired with an event that has an organizer, so it is read from the calendar and never written to it."
-msgstr ""
+msgstr "%(kind)s: привязано к событию, у которого есть организатор, поэтому данные читаются из календаря, но никогда в него не записываются."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The %(kind)s on the calendar ends before it starts, so it was not moved."
-msgstr ""
+msgstr "%(kind)s: в календаре окончание раньше начала, поэтому собеседование не перенесено."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The address book “%(name)s” is not on the server."
-msgstr ""
+msgstr "Адресной книги «%(name)s» нет на сервере."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The address must start with https:// — for example %(example)s."
-msgstr ""
+msgstr "Адрес должен начинаться с https://, например %(example)s."
 
 #: src/postulo_dav/backup.py
 msgid "The backup is not in the folder after the upload."
-msgstr ""
+msgstr "После отправки резервной копии нет в папке."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The calendar “%(name)s” does not take events, so it was not used."
-msgstr ""
+msgstr "Календарь «%(name)s» не принимает события, поэтому он не использован."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The calendar “%(name)s” is not on the server."
-msgstr ""
+msgstr "Календаря «%(name)s» нет на сервере."
 
 #: src/postulo_dav/sync.py
 msgid "The card could not be read, so it was not changed."
-msgstr ""
+msgstr "Не удалось прочитать карточку, поэтому она не изменена."
 
 #: src/postulo_dav/sync.py
 msgid "The card has no name to make a company of."
-msgstr ""
+msgstr "В карточке нет названия, поэтому из неё нельзя создать компанию."
 
 #: src/postulo_dav/sync.py
 msgid "The card has no name to make a contact of."
-msgstr ""
+msgstr "В карточке нет имени, поэтому из неё нельзя создать контакт."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The collection “%(href)s” is no longer on the server. It was not made again; choose another, or let it go."
-msgstr ""
+msgstr "Коллекции «%(href)s» больше нет на сервере. Заново она не создана; выберите другую или снимите выбор с этой."
 
 #: src/postulo_dav/sync.py
 msgid "The first sync will make what is missing."
-msgstr ""
+msgstr "Первая синхронизация создаст недостающее."
 
 #: src/postulo_dav/files.py
 #, python-format
 msgid "The folder %(path)s could not be made: the folder above it is not there."
-msgstr ""
+msgstr "Не удалось создать папку %(path)s: нет папки уровнем выше."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder %(path)s is not there on the server. Make it there first: Postulo does not make the folder the backups are kept in."
-msgstr ""
+msgstr "Папки %(path)s нет на сервере. Сначала создайте её там: Postulo не создаёт папку, в которой хранятся резервные копии."
 
 #: src/postulo_dav/store.py
 #, python-format
 msgid "The folder %(path)s is not there on the server. Make it there first: Postulo makes only the folders below it."
-msgstr ""
+msgstr "Папки %(path)s нет на сервере. Сначала создайте её там: Postulo создаёт только папки внутри неё."
 
 #: src/postulo_dav/store.py
 #, python-format
 msgid "The folder %(path)s is there, with %(count)d items in it."
-msgstr ""
+msgstr "Папка %(path)s есть, элементов в ней: %(count)d."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder %(path)s is there, with %(count)d of Postulo's backups in it."
-msgstr ""
+msgstr "Папка %(path)s есть, резервных копий Postulo в ней: %(count)d."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder has room for %(free)s and the backup needs %(needed)s, so nothing was sent."
-msgstr ""
+msgstr "В папке свободно %(free)s, а для резервной копии нужно %(needed)s, поэтому ничего не отправлено."
 
 #: src/postulo_dav/backup.py
 #, python-format
 msgid "The folder holds %(found)d bytes of it and the backup is %(size)d: not confirmed."
-msgstr ""
+msgstr "Размер резервной копии — %(size)d Б, а в папке из них только %(found)d Б: отправка не подтверждена."
 
 #: src/postulo_dav/files.py
 msgid "The folder is full: the server has no room for the file."
-msgstr ""
+msgstr "Папка заполнена: на сервере нет места для этого файла."
 
 #: src/postulo_dav/store.py
 msgid "The folder's full address, which has to exist. On Nextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Postulo makes the folders below it as it needs them and never writes outside it."
-msgstr ""
+msgstr "Полный адрес папки; она уже должна существовать. Для Nextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Postulo по мере необходимости создаёт папки внутри неё и никогда ничего не записывает за её пределами."
 
 #: src/postulo_dav/backup.py
 msgid "The folder's full address, which has to exist. On Nextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Use a folder for the archives alone."
-msgstr ""
+msgstr "Полный адрес папки; она уже должна существовать. Для Nextcloud: https://cloud.example.org/remote.php/dav/files/USER/FOLDER/. Отведите отдельную папку только для архивов."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server answered HTTP %(status)d for %(method)s %(path)s."
-msgstr ""
+msgstr "Ответ сервера: HTTP %(status)d на запрос %(method)s %(path)s."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The server does not let you write to “%(name)s”: read only."
-msgstr ""
+msgstr "Сервер не разрешает вам запись в «%(name)s»: только чтение."
 
 #: src/postulo_dav/dav.py
 msgid "The server does not name a calendar home."
-msgstr ""
+msgstr "Сервер не сообщает, где хранятся календари."
 
 #: src/postulo_dav/dav.py
 msgid "The server does not name an address book home."
-msgstr ""
+msgstr "Сервер не сообщает, где хранятся адресные книги."
 
 #: src/postulo_dav/backup.py
 msgid "The server does not say how big the file is, so it cannot confirm."
-msgstr ""
+msgstr "Сервер не сообщает размер файла, поэтому отправку нельзя подтвердить."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server does not say where the %(kind)s account is."
-msgstr ""
+msgstr "Сервер не сообщает, где находится учётная запись %(kind)s."
 
 #: src/postulo_dav/sync.py
 msgid "The server does not say whether it may be written"
-msgstr ""
+msgstr "Сервер не сообщает, разрешена ли запись"
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server pointed to an address outside its own (%(host)s); it was not followed."
-msgstr ""
+msgstr "Сервер указывает на чужой адрес (%(host)s); переход не выполнен."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server redirected %(path)s too many times."
-msgstr ""
+msgstr "Слишком много перенаправлений от сервера: %(path)s."
 
 #: src/postulo_dav/files.py
 msgid "The server redirected an upload, which is not followed."
-msgstr ""
+msgstr "Сервер перенаправляет отправку файла, а такие перенаправления не выполняются."
 
 #: src/postulo_dav/dav.py
 msgid "The server refused the user name or password."
-msgstr ""
+msgstr "Сервер не принимает имя пользователя или пароль."
 
 #: src/postulo_dav/sync.py
 msgid "The server would not make a task list, so it may not keep tasks."
-msgstr ""
+msgstr "Сервер отказывается создать список задач; возможно, он не хранит задачи."
 
 #: src/postulo_dav/sync.py
 msgid "The server's address, e.g. https://cloud.example.org, or the address of its DAV service where it lives under a path, e.g. https://example.org/dav.php/. Postulo finds the address book and calendar homes from there."
-msgstr ""
+msgstr "Адрес сервера, например https://cloud.example.org, или адрес его службы DAV, если она находится по отдельному пути, например https://example.org/dav.php/. По нему Postulo находит, где хранятся адресные книги и календари."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server's answer could not be read: %(error)s"
-msgstr ""
+msgstr "Не удалось прочитать ответ сервера: %(error)s"
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "The server's answer for %(path)s was too large or too slow, and was not read."
-msgstr ""
+msgstr "Ответ сервера для %(path)s слишком большой или слишком медленный, поэтому он не прочитан."
 
 #: src/postulo_dav/sync.py
 msgid "The task could not be read, so it was not changed."
-msgstr ""
+msgstr "Не удалось прочитать задачу, поэтому она не изменена."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task for “%(name)s” was removed from the task list; the reminder was kept."
-msgstr ""
+msgstr "Задача для напоминания «%(name)s» удалена из списка задач; напоминание сохранено."
 
 #: src/postulo_dav/sync.py
 msgid "The task has no due time to make a reminder of."
-msgstr ""
+msgstr "У задачи нет срока выполнения, поэтому из неё нельзя создать напоминание."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task list “%(name)s” is not on the server."
-msgstr ""
+msgstr "Списка задач «%(name)s» нет на сервере."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task “%(name)s” has no due time, so it was not made a reminder."
-msgstr ""
+msgstr "У задачи «%(name)s» нет срока выполнения, поэтому напоминание из неё не создано."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The task “%(name)s” was removed from the task list; it is not made again."
-msgstr ""
+msgstr "Задача «%(name)s» удалена из списка задач; заново она не создаётся."
 
 #: src/postulo_dav/backup.py
 msgid "The time for this upload ran out."
-msgstr ""
+msgstr "Время, отведённое на эту отправку, истекло."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The time of the %(kind)s on the calendar could not be used (%(why)s), so it was not moved."
-msgstr ""
+msgstr "%(kind)s: не удалось использовать время из календаря (%(why)s), поэтому собеседование не перенесено."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "The time of the task “%(name)s” could not be used (%(why)s), so the reminder was not moved."
-msgstr ""
+msgstr "Не удалось использовать время задачи «%(name)s» (%(why)s), поэтому напоминание не перенесено."
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py
 #, python-format
 msgid "There is room for %(size)s more."
-msgstr ""
+msgstr "Свободно ещё %(size)s."
 
 #: src/postulo_dav/dav.py
 #, python-format
 msgid "This collection is read only here, so a %(method)s was not sent."
-msgstr ""
+msgstr "Эта коллекция доступна здесь только для чтения, поэтому запрос %(method)s не отправлен."
 
 #: src/postulo_dav/store.py
 #, python-format
 msgid "Too many files already have the name %(name)s in that folder."
-msgstr ""
+msgstr "В этой папке уже слишком много файлов с именем %(name)s."
 
 #: src/postulo_dav/sync.py
 msgid "Used only while no collection is chosen below. A name or an address of a calendar; one that is not there is made by the first sync, unless read only is on. The whole calendar syncs, and a name two calendars share is refused."
-msgstr ""
+msgstr "Используется, только пока ниже не выбрана ни одна коллекция. Название или адрес календаря; отсутствующий календарь создаст первая синхронизация, если не включён режим «Только чтение». Календарь синхронизируется целиком, а название, общее для двух календарей, не принимается."
 
 #: src/postulo_dav/sync.py
 msgid "Used only while no collection is chosen below. A name or an address of a task list to keep your reminders in; blank, and none is used. A name that is not there is made by the first sync, unless read only is on. Needs a server that keeps tasks."
-msgstr ""
+msgstr "Используется, только пока ниже не выбрана ни одна коллекция. Название или адрес списка задач, в котором хранить ваши напоминания; если оставить поле пустым, список не используется. Список с названием, которого ещё нет, создаст первая синхронизация, если не включён режим «Только чтение». Нужен сервер, который хранит задачи."
 
 #: src/postulo_dav/sync.py
 msgid "Used only while no collection is chosen below. A name or an address of an address book; one that is not there is made by the first sync, unless read only is on. The whole address book syncs, and a name two address books share is refused."
-msgstr ""
+msgstr "Используется, только пока ниже не выбрана ни одна коллекция. Название или адрес адресной книги; отсутствующую книгу создаст первая синхронизация, если не включён режим «Только чтение». Адресная книга синхронизируется целиком, а название, общее для двух адресных книг, не принимается."
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py src/postulo_dav/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Имя пользователя"
 
 #: src/postulo_dav/sync.py
 msgid "web addresses"
-msgstr ""
+msgstr "веб-адреса"
 
 #: src/postulo_dav/backup.py src/postulo_dav/store.py
 msgid "WebDAV folder"
-msgstr ""
+msgstr "Папка WebDAV"
 
 #: src/postulo_dav/sync.py
 msgid "Which contacts get a card in the address book. Cards already there stay, and nothing more is sent to them while this is off."
-msgstr ""
+msgstr "Какие контакты получают карточку в адресной книге. Уже имеющиеся карточки остаются, но, пока отправка выключена, больше не обновляются."
 
 #: src/postulo_dav/sync.py
 msgid "Write each company as a card of its own (a company card, with its name and website), kept in step with the company."
-msgstr ""
+msgstr "Записывать каждую компанию в отдельную карточку (карточку компании с её названием и сайтом) и синхронизировать её с компанией."
 
 #: src/postulo_dav/sync.py
 msgid "Write your own details to a card of its own, one way: a change on the phone never reaches your profile."
-msgstr ""
+msgstr "Записывать ваши данные в отдельную карточку, только в одну сторону: изменение, сделанное на телефоне, никогда не попадает в ваш профиль."
 
 #: src/postulo_dav/sync.py
 msgid "your own card"
-msgstr ""
+msgstr "ваша карточка"
 
 #: src/postulo_dav/sync.py
 msgid "Your own card was not sent: your profile has no name."
-msgstr ""
+msgstr "Ваша карточка не отправлена: в профиле не указано имя."
 
 #: src/postulo_dav/sync.py
 msgid "Your own card was removed from the address book; kept."
-msgstr ""
+msgstr "Ваша карточка удалена из адресной книги; ваши данные здесь сохранены."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(href)s” could not be read: %(error)s"
-msgstr ""
+msgstr "Не удалось прочитать «%(href)s»: %(error)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” changed here, but changed on the phone later; took theirs."
-msgstr ""
+msgstr "«%(name)s»: изменено здесь, но позже изменено на телефоне; взята версия с телефона."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” changed on both sides at once; next run decides."
-msgstr ""
+msgstr "«%(name)s»: изменено одновременно с обеих сторон; выбор будет сделан при следующем запуске."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” changed on both sides, and the card from the phone gives no time: the phone's version was taken."
-msgstr ""
+msgstr "«%(name)s»: изменено с обеих сторон, а в карточке с телефона не указано время; взята версия с телефона."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” changed on the phone, but changed here later; kept ours."
-msgstr ""
+msgstr "«%(name)s»: изменено на телефоне, но позже изменено здесь; оставлена здешняя версия."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” could not be made into an interview: %(why)s"
-msgstr ""
+msgstr "Не удалось создать собеседование из события «%(name)s»: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” could not be made into an interview: its time cannot be read."
-msgstr ""
+msgstr "Не удалось создать собеседование из события «%(name)s»: его время не читается."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is not a calendar."
-msgstr ""
+msgstr "«%(name)s» — это не календарь."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is not a task list."
-msgstr ""
+msgstr "«%(name)s» — это не список задач."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is not an address book."
-msgstr ""
+msgstr "«%(name)s» — это не адресная книга."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” is shared with you to read only; the change on the phone was not applied."
-msgstr ""
+msgstr "Запись «%(name)s» доступна вам только для чтения; изменение, сделанное на телефоне, не применено."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” moved to another address on the server; still paired."
-msgstr ""
+msgstr "«%(name)s»: карточка получила другой адрес на сервере; привязка сохранена."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” was not changed from the card: %(why)s"
-msgstr ""
+msgstr "Запись «%(name)s» не изменена по данным карточки: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” was removed from the address book; kept here."
-msgstr ""
+msgstr "«%(name)s»: карточка удалена из адресной книги; здесь запись сохранена."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s” was skipped: %(reason)s"
-msgstr ""
+msgstr "«%(name)s» — пропущено: %(reason)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: %(what)s on the card were not taken, so that none kept here is lost."
-msgstr ""
+msgstr "«%(name)s»: %(what)s с карточки не приняты, чтобы не потерять ничего из сохранённого здесь."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: a number, address or web address on the card was not taken: %(why)s"
-msgstr ""
+msgstr "«%(name)s»: номер, адрес или веб-адрес с карточки не принят: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the email on the card was not taken: %(why)s"
-msgstr ""
+msgstr "«%(name)s»: адрес электронной почты с карточки не принят: %(why)s"
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the number on the card is already held by another record here, so it was not taken."
-msgstr ""
+msgstr "«%(name)s»: номер с карточки уже принадлежит другой записи, поэтому он не принят."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the number on the card was not taken."
-msgstr ""
+msgstr "«%(name)s»: номер с карточки не принят."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the web address on the card is not a web address, so it was not taken."
-msgstr ""
+msgstr "«%(name)s»: веб-адрес в карточке указан неверно, поэтому он не принят."
 
 #: src/postulo_dav/sync.py
 #, python-format
 msgid "“%(name)s”: the web address on the card was not taken."
-msgstr ""
+msgstr "«%(name)s»: веб-адрес с карточки не принят."
